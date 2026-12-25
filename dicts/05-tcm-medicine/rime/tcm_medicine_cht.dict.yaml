@@ -1,0 +1,2799 @@
+# Rime dictionary
+# encoding: utf-8
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Source: xiaogege6697/tcm-db + Elwyn921/Acu361 (WHO 361 standard acupoints)
+# Repo: https://github.com/crbanana1/open-chinese-ime-dicts
+---
+name: tcm_medicine_cht
+version: "2026.12.25"
+sort: by_weight
+use_preset_vocabulary: false
+...
+安宮牛黃丸	an gong niu huang wan	1588
+八珍湯	ba zhen tang	1588
+八正散	ba zheng san	1588
+敗毒散	bai du san	1588
+百合固金湯	bai he gu jin tang	1588
+白虎湯	bai hu tang	1588
+白頭翁湯	bai tou weng tang	1588
+半夏白朮天麻湯	ban xia bai zhu tian ma tang	1588
+半夏厚朴湯	ban xia hou po tang	1588
+半夏瀉心湯	ban xia xie xin tang	1588
+保和丸	bao he wan	1588
+貝母瓜蔞散	bei mu gua lou san	1588
+萆薢分清飲	bi xie fen qing yin	1588
+補陽還五湯	bu yang hai wu tang	1588
+補中益氣湯	bu zhong yi qi tang	1588
+參苓白朮散	can ling bai zhu san	1588
+參蘇飲	can su yin	1588
+柴胡疏肝散	chai hu shu gan san	1588
+川芎茶調散	chuan xiong cha diao san	1588
+磁朱丸	ci zhu wan	1588
+大補陰丸	da bu yin wan	1588
+大柴胡湯	da chai hu tang	1588
+大承氣湯	da cheng qi tang	1588
+大定風珠	da ding feng zhu	1588
+大黃牡丹湯	da huang mu dan tang	1588
+大建中湯	da jian zhong tang	1588
+大青龍湯	da qing long tang	1588
+丹蔘飲	dan shen yin	1588
+當歸補血湯	dang gui bu xue tang	1588
+當歸六黃湯	dang gui liu huang tang	1588
+當歸四逆湯	dang gui si ni tang	1588
+導赤散	dao chi san	1588
+地黃飲子	di huang yin zi	1588
+調胃承氣湯	diao wei cheng qi tang	1588
+定喘湯	ding chuan tang	1588
+獨活寄生湯	du huo ji sheng tang	1588
+二陳湯	er chen tang	1588
+防己黃芪湯	fang ji huang qi tang	1588
+肥兒丸	fei er wan	1588
+茯苓丸	fu ling wan	1588
+復元活血湯	fu yuan huo xue tang	1588
+甘露消毒丹	gan lu xiao du dan	1588
+甘麥大棗湯	gan mai da zao tang	1588
+葛根芩連湯	ge gen qin lian tang	1588
+固衝湯	gu chong tang	1588
+瓜蔞薤白白酒湯	gua lou xie bai bai jiu tang	1588
+歸脾湯	gui pi tang	1588
+桂枝茯苓丸	gui zhi fu ling wan	1588
+桂枝湯	gui zhi tang	1588
+蒿芩清膽湯	hao qin qing dan tang	1588
+槐花散	huai hua san	1588
+黃連解毒湯	huang lian jie du tang	1588
+黃土湯	huang tu tang	1588
+藿香正氣散	huo xiang zheng qi san	1588
+濟川煎	ji chuan jian	1588
+加味逍遙散	jia wei xiao yao san	1588
+健脾丸	jian pi wan	1588
+金匱腎氣丸	jin kui shen qi wan	1588
+金鎖固精丸	jin suo gu jing wan	1588
+九味羌活湯	jiu wei qiang huo tang	1588
+橘皮竹茹湯	ju pi zhu ru tang	1588
+咳血方	ke xie fang	1588
+理中丸	li zhong wan	1588
+連樸飲	lian pu yin	1588
+苓甘五味姜辛湯	ling gan wu wei jiang xin tang	1588
+苓桂術甘湯	ling gui shu gan tang	1588
+羚角鉤藤湯	ling jiao gou teng tang	1588
+六味地黃丸	liu wei di huang wan	1588
+六一散	liu yi san	1588
+龍膽瀉肝湯	long dan xie gan tang	1588
+麻黃湯	ma huang tang	1588
+麻杏石甘湯	ma xing shi gan tang	1588
+麻子仁丸	ma zi ren wan	1588
+麥門冬湯	mai men dong tang	1588
+牡蠣散	mu li san	1588
+木香檳榔丸	mu xiang bin lang wan	1588
+暖肝煎	nuan gan jian	1588
+平胃散	ping wei san	1588
+普濟消毒飲	pu ji xiao du yin	1588
+牽正散	qian zheng san	1588
+羌活勝溼湯	qiang huo sheng shi tang	1588
+清骨散	qing gu san	1588
+青蒿鱉甲湯	qing hao bie jia tang	1588
+清氣化痰丸	qing qi hua tan wan	1588
+清暑益氣湯	qing shu yi qi tang	1588
+清胃散	qing wei san	1588
+清營湯	qing ying tang	1588
+清燥救肺湯	qing zao jiu fei tang	1588
+三仁湯	san ren tang	1588
+桑菊飲	sang ju yin	1588
+桑螵蛸散	sang piao xiao san	1588
+沙蔘麥冬湯	sha shen mai dong tang	1588
+芍藥湯	shao yao tang	1588
+腎氣丸	shen qi wan	1588
+生化湯	sheng hua tang	1588
+生脈散	sheng mai san	1588
+十灰散	shi hui san	1588
+實脾散	shi pi san	1588
+十全大補湯	shi quan da bu tang	1588
+失笑散	shi xiao san	1588
+十棗湯	shi zao tang	1588
+四君子湯	si jun zi tang	1588
+四逆散	si ni san	1588
+四逆湯	si ni tang	1588
+四神丸	si shen wan	1588
+四生丸	si sheng wan	1588
+四物湯	si wu tang	1588
+蘇合香丸	su he xiang wan	1588
+蘇子降氣湯	su zi jiang qi tang	1588
+酸棗仁湯	suan zao ren tang	1588
+桃核承氣湯	tao he cheng qi tang	1588
+天麻鉤藤飲	tian ma gou teng yin	1588
+天台烏藥散	tian tai wu yao san	1588
+天王補心丹	tian wang bu xin dan	1588
+痛瀉要方	tong xie yao fang	1588
+完帶湯	wan dai tang	1588
+溫膽湯	wen dan tang	1588
+溫經湯	wen jing tang	1588
+溫脾湯	wen pi tang	1588
+五苓散	wu ling san	1588
+烏梅丸	wu mei wan	1588
+吳茱萸湯	wu zhu yu tang	1588
+犀角地黃湯	xi jiao di huang tang	1588
+仙方活命飲	xian fang huo ming yin	1588
+香薷散	xiang ru san	1588
+小柴胡湯	xiao chai hu tang	1588
+小承氣湯	xiao cheng qi tang	1588
+消風散	xiao feng san	1588
+小薊飲子	xiao ji yin zi	1588
+小建中湯	xiao jian zhong tang	1588
+小青龍湯	xiao qing long tang	1588
+小陷胸湯	xiao xian xiong tang	1588
+逍遙散	xiao yao san	1588
+瀉白散	xie bai san	1588
+杏蘇散	xing su san	1588
+旋覆代赭湯	xuan fu dai zhe tang	1588
+血府逐瘀湯	xue fu zhu yu tang	1588
+陽和湯	yang he tang	1588
+養陰清肺湯	yang yin qing fei tang	1588
+一貫煎	yi guan jian	1588
+茵陳蒿湯	yin chen hao tang	1588
+銀翹散	yin qiao san	1588
+右歸丸	you gui wan	1588
+玉女煎	yu nv jian	1588
+玉屏風散	yu ping feng san	1588
+玉真散	yu zhen san	1588
+越鞠丸	yue ju wan	1588
+增液湯	zeng ye tang	1588
+鎮肝熄風湯	zhen gan xi feng tang	1588
+真人養髒湯	zhen ren yang zang tang	1588
+真武湯	zhen wu tang	1588
+至寶丹	zhi bao dan	1588
+炙甘草湯	zhi gan cao tang	1588
+枳實導滯丸	zhi shi dao zhi wan	1588
+枳實薤白桂枝湯	zhi shi xie bai gui zhi tang	1588
+枳術丸	zhi shu wan	1588
+豬苓湯	zhu ling tang	1588
+硃砂安神丸	zhu sha an shen wan	1588
+竹葉石膏湯	zhu ye shi gao tang	1588
+紫雪丹	zi xue dan	1588
+左歸丸	zuo gui wan	1588
+左金丸	zuo jin wan	1588
+白芍	bai shao	1564
+炙甘草	zhi gan cao	1522
+艾葉	ai ye	1416
+巴豆	ba dou	1416
+巴戟天	ba ji tian	1416
+百部	bai bu	1416
+白豆蔻	bai dou kou	1416
+白礬	bai fan	1416
+白果	bai guo	1416
+百合	bai he	1416
+白花蛇舌草	bai hua she she cao	1416
+白及	bai ji	1416
+敗醬草	bai jiang cao	1416
+白芥子	bai jie zi	1416
+白茅根	bai mao gen	1416
+白前	bai qian	1416
+白頭翁	bai tou weng	1416
+白芷	bai zhi	1416
+白朮	bai zhu	1416
+柏子仁	bai zi ren	1416
+板藍根	ban lan gen	1416
+半夏	ban xia	1416
+半枝蓮	ban zhi lian	1416
+備急千金要方	bei ji qian jin yao fang	1416
+北沙蔘	bei sha shen	1416
+本草綱目	ben cao gang mu	1416
+蓽茇	bi ba	1416
+萆薢	bi xie	1416
+萹蓄	bian xu	1416
+鱉甲	bie jia	1416
+瀕湖脈學	bin hu mai xue	1416
+檳榔	bing lang	1416
+冰片	bing pian	1416
+薄荷	bo he	1416
+補骨脂	bu gu zhi	1416
+蒼朮	cang zhu	1416
+草豆蔻	cao dou kou	1416
+草果	cao guo	1416
+側柏葉	ce bai ye	1416
+柴胡	chai hu	1416
+蟾酥	chan su	1416
+蟬蛻	chan tui	1416
+車前子	che qian zi	1416
+陳皮	chen pi	1416
+沉香	chen xiang	1416
+赤芍	chi shao	1416
+赤石脂	chi shi zhi	1416
+重樓	chong lou	1416
+衝脈	chong mai	1416
+川貝母	chuan bei mu	1416
+川楝子	chuan lian zi	1416
+川牛膝	chuan niu xi	1416
+穿心蓮	chuan xin lian	1416
+川芎	chuan xiong	1416
+椿皮	chun pi	1416
+刺蒺藜	ci ji li	1416
+磁石	ci shi	1416
+大黃	da huang	1416
+大薊	da ji	1416
+大青葉	da qing ye	1416
+大棗	da zao	1416
+帶脈	dai mai	1416
+代赭石	dai zhe shi	1416
+膽南星	dan nan xing	1416
+丹蔘	dan shen	1416
+當歸	dang gui	1416
+黨蔘	dang shen	1416
+地骨皮	di gu pi	1416
+地龍	di long	1416
+地榆	di yu	1416
+丁香	ding xiang	1416
+冬蟲夏草	dong chong xia cao	1416
+獨活	du huo	1416
+督脈	du mai	1416
+杜仲	du zhong	1416
+阿膠	e jiao	1416
+莪術	e zhu	1416
+法半夏	fa ban xia	1416
+番瀉葉	fan xie ye	1416
+防風	fang feng	1416
+防己	fang ji	1416
+佛手	fo shou	1416
+茯苓	fu ling	1416
+覆盆子	fu pen zi	1416
+茯神	fu shen	1416
+浮小麥	fu xiao mai	1416
+附子	fu zi	1416
+甘草	gan cao	1416
+乾薑	gan jiang	1416
+甘遂	gan sui	1416
+藁本	gao ben	1416
+高良薑	gao liang jiang	1416
+葛根	ge gen	1416
+蛤蚧	ge jie	1416
+枸杞子	gou qi zi	1416
+鉤藤	gou teng	1416
+骨碎補	gu sui bu	1416
+谷芽	gu ya	1416
+瓜蔞	gua lou	1416
+貫衆	guan zhong	1416
+龜甲	gui jia	1416
+桂枝	gui zhi	1416
+海風藤	hai feng teng	1416
+海金沙	hai jin sha	1416
+海螵蛸	hai piao xiao	1416
+海藻	hai zao	1416
+合歡皮	he huan pi	1416
+鶴蝨	he shi	1416
+何首烏	he shou wu	1416
+核桃仁	he tao ren	1416
+訶子	he zi	1416
+紅花	hong hua	1416
+厚朴	hou po	1416
+胡黃連	hu huang lian	1416
+胡椒	hu jiao	1416
+琥珀	hu po	1416
+虎杖	hu zhang	1416
+花椒	hua jiao	1416
+滑石	hua shi	1416
+槐花	huai hua	1416
+黃柏	huang bo	1416
+黃帝內經	huang di nei jing	1416
+黃精	huang jing	1416
+黃連	huang lian	1416
+黃芪	huang qi	1416
+黃芩	huang qin	1416
+火麻仁	huo ma ren	1416
+藿香	huo xiang	1416
+雞內金	ji nei jin	1416
+雞血藤	ji xue teng	1416
+姜半夏	jiang ban xia	1416
+殭蠶	jiang can	1416
+薑黃	jiang huang	1416
+桔梗	jie geng	1416
+金匱要略	jin kui yao lve	1416
+金錢草	jin qian cao	1416
+金銀花	jin yin hua	1416
+金櫻子	jin ying zi	1416
+京大戟	jing da ji	1416
+荊芥	jing jie	1416
+景嶽全書	jing yue quan shu	1416
+菊花	ju hua	1416
+決明子	jue ming zi	1416
+苦楝皮	ku lian pi	1416
+苦蔘	ku shen	1416
+苦杏仁	ku xing ren	1416
+款冬花	kuan dong hua	1416
+昆布	kun bu	1416
+萊菔子	lai fu zi	1416
+連翹	lian qiao	1416
+蓮子	lian zi	1416
+靈樞	ling shu	1416
+羚羊角	ling yang jiao	1416
+硫黃	liu huang	1416
+龍膽草	long dan cao	1416
+龍骨	long gu	1416
+爐甘石	lu gan shi	1416
+蘆根	lu gen	1416
+鹿茸	lu rong	1416
+羅布麻葉	luo bu ma ye	1416
+絡石藤	luo shi teng	1416
+馬勃	ma bo	1416
+馬兜鈴	ma dou ling	1416
+麻黃	ma huang	1416
+麻黃根	ma huang gen	1416
+馬錢子	ma qian zi	1416
+麥冬	mai dong	1416
+脈經	mai jing	1416
+麥芽	mai ya	1416
+蔓荊子	man jing zi	1416
+芒硝	mang xiao	1416
+虻蟲	meng chong	1416
+墨旱蓮	mo han lian	1416
+沒藥	mo yao	1416
+牡丹皮	mu dan pi	1416
+木瓜	mu gua	1416
+牡蠣	mu li	1416
+木通	mu tong	1416
+木香	mu xiang	1416
+南瓜子	nan gua zi	1416
+難經	nan jing	1416
+南沙蔘	nan sha shen	1416
+牛蒡子	niu bang zi	1416
+牛黃	niu huang	1416
+牛膝	niu xi	1416
+女貞子	nv zhen zi	1416
+胖大海	pang da hai	1416
+炮姜	pao jiang	1416
+佩蘭	pei lan	1416
+硼砂	peng sha	1416
+枇杷葉	pi pa ye	1416
+脾胃論	pi wei lun	1416
+蒲公英	pu gong ying	1416
+蒲黃	pu huang	1416
+奇經八脈	qi jing ba mai	1416
+茜草	qian cao	1416
+前胡	qian hu	1416
+千金翼方	qian jin yi fang	1416
+牽牛子	qian niu zi	1416
+芡實	qian shi	1416
+羌活	qiang huo	1416
+秦艽	qin jiao	1416
+清半夏	qing ban xia	1416
+青蒿	qing hao	1416
+青皮	qing pi	1416
+瞿麥	qu mai	1416
+全蠍	quan xie	1416
+任脈	ren mai	1416
+人蔘	ren shen	1416
+肉蓯蓉	rou cong rong	1416
+肉豆蔻	rou dou kou	1416
+肉桂	rou gui	1416
+乳香	ru xiang	1416
+三棱	san leng	1416
+三七	san qi	1416
+桑白皮	sang bai pi	1416
+桑寄生	sang ji sheng	1416
+桑螵蛸	sang piao xiao	1416
+桑葉	sang ye	1416
+砂仁	sha ren	1416
+沙苑子	sha yuan zi	1416
+山豆根	shan dou gen	1416
+山藥	shan yao	1416
+山楂	shan zha	1416
+山茱萸	shan zhu yu	1416
+傷寒論	shang han lun	1416
+蛇牀子	she chuang zi	1416
+麝香	she xiang	1416
+神農本草經	shen nong ben cao jing	1416
+神曲	shen qu	1416
+生地黃	sheng di huang	1416
+生薑	sheng jiang	1416
+升麻	sheng ma	1416
+石菖蒲	shi chang pu	1416
+柿蒂	shi di	1416
+十二正經	shi er zheng jing	1416
+石膏	shi gao	1416
+石決明	shi jue ming	1416
+使君子	shi jun zi	1416
+手厥陰心包經	shou jue yin xin bao jing	1416
+手少陽三焦經	shou shao yang san jiao jing	1416
+手少陰心經	shou shao yin xin jing	1416
+手太陽小腸經	shou tai yang xiao chang jing	1416
+手太陰肺經	shou tai yin fei jing	1416
+首烏藤	shou wu teng	1416
+手陽明大腸經	shou yang ming da chang jing	1416
+熟地黃	shu di huang	1416
+水牛角	shui niu jiao	1416
+水蛭	shui zhi	1416
+蘇合香	su he xiang	1416
+素問	su wen	1416
+酸棗仁	suan zao ren	1416
+鎖陽	suo yang	1416
+太平惠民和劑局方	tai ping hui min he ji ju fang	1416
+太子參	tai zi shen	1416
+檀香	tan xiang	1416
+湯頭歌訣	tang tou ge jue	1416
+桃仁	tao ren	1416
+天冬	tian dong	1416
+天花粉	tian hua fen	1416
+天麻	tian ma	1416
+天南星	tian nan xing	1416
+天竺黃	tian zhu huang	1416
+葶藶子	ting li zi	1416
+通草	tong cao	1416
+土鱉蟲	tu bie chong	1416
+土茯苓	tu fu ling	1416
+菟絲子	tu si zi	1416
+外臺祕要	wai tai mi yao	1416
+王不留行	wang bu liu xing	1416
+威靈仙	wei ling xian	1416
+溫病條辨	wen bing tiao bian	1416
+溫熱論	wen re lun	1416
+五倍子	wu bei zi	1416
+蜈蚣	wu gong	1416
+五加皮	wu jia pi	1416
+五靈脂	wu ling zhi	1416
+烏梅	wu mei	1416
+五味子	wu wei zi	1416
+烏藥	wu yao	1416
+吳茱萸	wu zhu yu	1416
+豨薟草	xi xian cao	1416
+細辛	xi xin	1416
+西洋參	xi yang shen	1416
+夏枯草	xia ku cao	1416
+仙鶴草	xian he cao	1416
+仙茅	xian mao	1416
+香附	xiang fu	1416
+小茴香	xiao hui xiang	1416
+小薊	xiao ji	1416
+薤白	xie bai	1416
+辛夷	xin yi	1416
+雄黃	xiong huang	1416
+續斷	xu duan	1416
+旋覆花	xuan fu hua	1416
+玄蔘	xuan shen	1416
+延胡索	yan hu suo	1416
+陽蹺脈	yang qiao mai	1416
+陽維脈	yang wei mai	1416
+藥性賦	yao xing fu	1416
+射干	ye gan	1416
+益母草	yi mu cao	1416
+薏苡仁	yi yi ren	1416
+益智仁	yi zhi ren	1416
+醫宗金鑑	yi zong jin jian	1416
+銀柴胡	yin chai hu	1416
+茵陳	yin chen	1416
+陰蹺脈	yin qiao mai	1416
+陰維脈	yin wei mai	1416
+淫羊藿	yin yang huo	1416
+罌粟殼	ying su qiao	1416
+禹白附	yu bai fu	1416
+鬱金	yu jin	1416
+郁李仁	yu li ren	1416
+魚腥草	yu xing cao	1416
+玉竹	yu zhu	1416
+芫花	yuan hua	1416
+遠志	yuan zhi	1416
+皂莢	zao jia	1416
+澤蘭	ze lan	1416
+澤瀉	ze xie	1416
+浙貝母	zhe bei mu	1416
+鍼灸大成	zhen jiu da cheng	1416
+鍼灸甲乙經	zhen jiu jia yi jing	1416
+珍珠母	zhen zhu mu	1416
+知母	zhi mu	1416
+枳殼	zhi qiao	1416
+枳實	zhi shi	1416
+梔子	zhi zi	1416
+竹瀝	zhu li	1416
+豬苓	zhu ling	1416
+竹茹	zhu ru	1416
+硃砂	zhu sha	1416
+紫草	zi cao	1416
+紫河車	zi he che	1416
+紫花地丁	zi hua di ding	1416
+自然銅	zi ran tong	1416
+紫蘇葉	zi su ye	1416
+紫蘇子	zi su zi	1416
+紫菀	zi wan	1416
+足厥陰肝經	zu jue yin gan jing	1416
+足少陽膽經	zu shao yang dan jing	1416
+足少陰腎經	zu shao yin shen jing	1416
+足太陽膀胱經	zu tai yang pang guang jing	1416
+足太陰脾經	zu tai yin pi jing	1416
+足陽明胃經	zu yang ming wei jing	1416
+炮附子	pao fu zi	1255
+阿膠	a jiao	1002
+黃柏	huang bai	1002
+枳殼	zhi ke	1002
+本草	ben cao	893
+督俞	du shu	893
+肺俞	fei shu	893
+扶陽	fu yang	893
+肝關	gan guan	893
+肝俞	gan shu	893
+公孫	gong sun	893
+合谷	he gu	893
+後溪	hou xi	893
+後谿	hou xi	893
+肩井	jian jing	893
+解溪	jie xi	893
+京門	jing men	893
+睛明	jing ming	893
+巨闕	ju que	893
+列缺	lie que	893
+臨牀醫案	lin chuang yi an	893
+靈臺	ling tai	893
+內關	nei guan	893
+脾俞	pi shu	893
+曲池	qu chi	893
+日月	ri yue	893
+乳根	ru gen	893
+申脈	shen mai	893
+神門	shen men	893
+腎俞	shen shu	893
+束骨	shu gu	893
+太白	tai bai	893
+太沖	tai chong	893
+天突	tian tu	893
+頭臨泣	tou lin qi	893
+外關	wai guan	893
+委中	wei zhong	893
+俠溪	xia xi	893
+俠谿	xia xi	893
+心俞	xin shu	893
+行間	xing jian	893
+陽池	yang chi	893
+養老	yang lao	893
+腰腿點	yao tui dian	893
+易筋經	yi jin jing	893
+陰谷	yin gu	893
+魚際	yu ji	893
+照海	zhao hai	893
+鍼灸	zhen jiu	893
+支溝	zhi gou	893
+仲景心法	zhong jing xin fa	893
+中脘	zhong wan	893
+中渚	zhong zhu	893
+足臨泣	zu lin qi	893
+足三里	zu san li	893
+左肩井	zuo jian jing	893
+左足三里	zuo zu san li	893
+白環俞	bai huan shu	796
+百會	bai hui	796
+胞肓	bao huang	796
+本神	ben shen	796
+髀關	bi guan	796
+臂臑	bi nao	796
+秉風	bing feng	796
+步廊	bu lang	796
+不容	bu rong	796
+長強	chang qiang	796
+承扶	cheng fu	796
+承光	cheng guang	796
+承漿	cheng jiang	796
+承筋	cheng jin	796
+承靈	cheng ling	796
+承滿	cheng man	796
+承泣	cheng qi	796
+承山	cheng shan	796
+瘈脈	chi mai	796
+尺澤	chi ze	796
+衝門	chong men	796
+衝陽	chong yang	796
+次髎	ci liao	796
+攢竹	cuan zhu	796
+大包	da bao	796
+大腸俞	da chang shu	796
+大都	da du	796
+大敦	da dun	796
+大赫	da he	796
+大橫	da heng	796
+大巨	da ju	796
+大陵	da ling	796
+大迎	da ying	796
+大鐘	da zhong	796
+大杼	da zhu	796
+大椎	da zhui	796
+膽俞	dan shu	796
+膻中	dan zhong	796
+地倉	di cang	796
+地機	di ji	796
+地五會	di wu hui	796
+犢鼻	du bi	796
+兌端	dui duan	796
+耳和髎	er he liao	796
+二間	er jian	796
+耳門	er men	796
+飛揚	fei yang	796
+風池	feng chi	796
+風府	feng fu	796
+豐隆	feng long	796
+風門	feng men	796
+風市	feng shi	796
+腹哀	fu ai	796
+浮白	fu bai	796
+附分	fu fen	796
+腹結	fu jie	796
+復溜	fu liu	796
+浮郄	fu qie	796
+府舍	fu she	796
+腹通谷	fu tong gu	796
+伏兔	fu tu	796
+扶突	fu tu	796
+跗陽	fu yang	796
+膏肓	gao huang	796
+膈關	ge guan	796
+膈俞	ge shu	796
+關衝	guan chong	796
+關門	guan men	796
+關元	guan yuan	796
+關元俞	guan yuan shu	796
+光明	guang ming	796
+歸來	gui lai	796
+頷厭	han yan	796
+合陽	he yang	796
+橫骨	heng gu	796
+後頂	hou ding	796
+華蓋	hua gai	796
+滑肉門	hua rou men	796
+環跳	huan tiao	796
+肓門	huang men	796
+肓俞	huang shu	796
+會陽	hui yang	796
+會陰	hui yin	796
+會宗	hui zong	796
+魂門	hun men	796
+急脈	ji mai	796
+箕門	ji men	796
+極泉	ji quan	796
+脊中	ji zhong	796
+頰車	jia che	796
+建裏	jian li	796
+肩髎	jian liao	796
+間使	jian shi	796
+肩外俞	jian wai shu	796
+肩髃	jian yu	796
+肩貞	jian zhen	796
+肩中俞	jian zhong shu	796
+角孫	jiao sun	796
+交信	jiao xin	796
+金匱要略紫極	jin kui yao lve zi ji	796
+金門	jin men	796
+筋縮	jin suo	796
+京骨	jing gu	796
+經渠	jing qu	796
+鳩尾	jiu wei	796
+巨骨	ju gu	796
+居髎	ju liao	796
+巨髎	ju liao	796
+厥陰俞	jue yin shu	796
+齦交	ken jiao	796
+孔最	kong zui	796
+口禾髎	kou he liao	796
+庫房	ku fang	796
+崑崙	kun lun	796
+勞宮	lao gong	796
+厲兌	li dui	796
+蠡溝	li gou	796
+廉泉	lian quan	796
+梁門	liang men	796
+梁丘	liang qiu	796
+靈道	ling dao	796
+靈墟	ling xu	796
+漏谷	lou gu	796
+顱息	lu xi	796
+絡卻	luo que	796
+眉衝	mei chong	796
+祕傳眼科七十二症全書	mi chuan yan ke qi shi er zheng quan shu	796
+命門	ming men	796
+目窗	mu chuang	796
+腦戶	nao hu	796
+臑會	nao hui	796
+腦空	nao kong	796
+臑俞	nao shu	796
+內庭	nei ting	796
+膀胱俞	pang guang shu	796
+偏歷	pian li	796
+魄戶	po hu	796
+僕參	pu can	796
+氣衝	qi chong	796
+氣海	qi hai	796
+氣海俞	qi hai shu	796
+氣戶	qi hu	796
+期門	qi men	796
+氣舍	qi she	796
+氣穴	qi xue	796
+前頂	qian ding	796
+前谷	qian gu	796
+強間	qiang jian	796
+郄門	qie men	796
+清冷淵	qing leng yuan	796
+青靈	qing ling	796
+丘墟	qiu xu	796
+曲鬢	qu bin	796
+曲差	qu cha	796
+曲骨	qu gu	796
+曲泉	qu quan	796
+曲垣	qu yuan	796
+曲澤	qu ze	796
+顴髎	quan liao	796
+缺盆	que pen	796
+然谷	ran gu	796
+人迎	ren ying	796
+乳中	ru zhong	796
+三間	san jian	796
+三焦俞	san jiao shu	796
+三陽絡	san yang luo	796
+三陰交	san yin jiao	796
+上關	shang guan	796
+上巨虛	shang ju xu	796
+上廉	shang lian	796
+上髎	shang liao	796
+商丘	shang qiu	796
+商曲	shang qu	796
+上脘	shang wan	796
+上星	shang xing	796
+商陽	shang yang	796
+少衝	shao chong	796
+少府	shao fu	796
+少海	shao hai	796
+少商	shao shang	796
+少澤	shao ze	796
+神藏	shen cang	796
+神道	shen dao	796
+神封	shen feng	796
+神闕	shen que	796
+神堂	shen tang	796
+神庭	shen ting	796
+身柱	shen zhu	796
+食竇	shi dou	796
+石關	shi guan	796
+石門	shi men	796
+手三里	shou san li	796
+手五里	shou wu li	796
+率谷	shuai gu	796
+水道	shui dao	796
+水分	shui fen	796
+水溝	shui gou	796
+水泉	shui quan	796
+水突	shui tu	796
+四白	si bai	796
+四瀆	si du	796
+四滿	si man	796
+絲竹空	si zhu kong	796
+素髎	su liao	796
+太溪	tai xi	796
+太乙	tai yi	796
+太淵	tai yuan	796
+陶道	tao dao	796
+天池	tian chi	796
+天衝	tian chong	796
+天窗	tian chuang	796
+天鼎	tian ding	796
+天府	tian fu	796
+天井	tian jing	796
+天髎	tian liao	796
+天泉	tian quan	796
+天容	tian rong	796
+天樞	tian shu	796
+天溪	tian xi	796
+天牖	tian you	796
+天柱	tian zhu	796
+天宗	tian zong	796
+條口	tiao kou	796
+聽宮	ting gong	796
+聽會	ting hui	796
+通裏	tong li	796
+通天	tong tian	796
+瞳子髎	tong zi liao	796
+頭竅陰	tou qiao yin	796
+頭維	tou wei	796
+外陵	wai ling	796
+外丘	wai qiu	796
+完骨	wan gu	796
+腕骨	wan gu	796
+胃倉	wei cang	796
+維道	wei dao	796
+胃俞	wei shu	796
+委陽	wei yang	796
+溫溜	wen liu	796
+五處	wu chu	796
+五樞	wu shu	796
+屋翳	wu yi	796
+膝關	xi guan	796
+膝陽關	xi yang guan	796
+俠白	xia bai	796
+下關	xia guan	796
+下巨虛	xia ju xu	796
+下廉	xia lian	796
+下髎	xia liao	796
+下脘	xia wan	796
+陷谷	xian gu	796
+小腸俞	xiao chang shu	796
+小海	xiao hai	796
+消濼	xiao luo	796
+囟會	xin hui	796
+胸鄉	xiong xiang	796
+璇璣	xuan ji	796
+懸釐	xuan li	796
+懸顱	xuan lu	796
+懸樞	xuan shu	796
+懸鐘	xuan zhong	796
+血海	xue hai	796
+啞門	ya men	796
+陽白	yang bai	796
+陽輔	yang fu	796
+陽綱	yang gang	796
+陽穀	yang gu	796
+陽交	yang jiao	796
+陽陵泉	yang ling quan	796
+陽溪	yang xi	796
+腰俞	yao shu	796
+腰陽關	yao yang guan	796
+液門	ye men	796
+翳風	yi feng	796
+意舍	yi she	796
+譩譆	yi xi	796
+隱白	yin bai	796
+陰包	yin bao	796
+陰都	yin dou	796
+陰交	yin jiao	796
+陰廉	yin lian	796
+陰陵泉	yin ling quan	796
+殷門	yin men	796
+陰郄	yin qie	796
+陰市	yin shi	796
+膺窗	ying chuang	796
+迎香	ying xiang	796
+湧泉	yong quan	796
+幽門	you men	796
+俞府	yu fu	796
+玉堂	yu tang	796
+玉枕	yu zhen	796
+彧中	yu zhong	796
+原文	yuan wen	796
+淵腋	yuan ye	796
+雲門	yun men	796
+章門	zhang men	796
+輒筋	zhe jin	796
+正營	zheng ying	796
+秩邊	zhi bian	796
+志室	zhi shi	796
+至陽	zhi yang	796
+至陰	zhi yin	796
+支正	zhi zheng	796
+中衝	zhong chong	796
+中瀆	zhong du	796
+中都	zhong du	796
+中封	zhong feng	796
+中府	zhong fu	796
+中極	zhong ji	796
+中髎	zhong liao	796
+中膂俞	zhong lv shu	796
+中樞	zhong shu	796
+中庭	zhong ting	796
+中注	zhong zhu	796
+肘髎	zhou liao	796
+周榮	zhou rong	796
+築賓	zhu bin	796
+紫宮	zi gong	796
+足竅陰	zu qiao yin	796
+足通谷	zu tong gu	796
+足五里	zu wu li	796
+熟地	shu di	758
+生地	sheng di	719
+射干麻黃湯	ye gan ma huang tang	674
+黃連阿膠湯	huang lian e jiao tang	653
+經外奇穴	jing wai qi xue	632
+杏仁	xing ren	623
+甘草附子湯	gan cao fu zi tang	612
+腎着湯	shen zhe tang	591
+炒麥芽	chao mai ya	578
+丹皮	dan pi	578
+膻中	shan zhong	563
+南星	nan xing	563
+天花	tian hua	532
+麻黃附子細辛湯	ma huang fu zi xi xin tang	526
+敗龜板	bai gui ban	516
+桂枝芍藥知母湯	gui zhi shao yao zhi mu tang	503
+督俞穴	du shu xue	502
+肺俞穴	fei shu xue	502
+肝關穴	gan guan xue	502
+肝俞穴	gan shu xue	502
+公孫穴	gong sun xue	502
+合谷穴	he gu xue	502
+後溪穴	hou xi xue	502
+後谿穴	hou xi xue	502
+肩井穴	jian jing xue	502
+解溪穴	jie xi xue	502
+京門穴	jing men xue	502
+睛明穴	jing ming xue	502
+巨闕穴	ju que xue	502
+列缺穴	lie que xue	502
+靈臺穴	ling tai xue	502
+內關穴	nei guan xue	502
+脾俞穴	pi shu xue	502
+曲池穴	qu chi xue	502
+日月穴	ri yue xue	502
+乳根穴	ru gen xue	502
+申脈穴	shen mai xue	502
+神門穴	shen men xue	502
+腎俞穴	shen shu xue	502
+束骨穴	shu gu xue	502
+太白穴	tai bai xue	502
+太沖穴	tai chong xue	502
+天突穴	tian tu xue	502
+頭臨泣穴	tou lin qi xue	502
+外關穴	wai guan xue	502
+委中穴	wei zhong xue	502
+俠溪穴	xia xi xue	502
+俠谿穴	xia xi xue	502
+心俞穴	xin shu xue	502
+行間穴	xing jian xue	502
+陽池穴	yang chi xue	502
+養老穴	yang lao xue	502
+腰腿點穴	yao tui dian xue	502
+陰谷穴	yin gu xue	502
+魚際穴	yu ji xue	502
+照海穴	zhao hai xue	502
+支溝穴	zhi gou xue	502
+中脘穴	zhong wan xue	502
+中渚穴	zhong zhu xue	502
+足臨泣穴	zu lin qi xue	502
+足三里穴	zu san li xue	502
+左肩井穴	zuo jian jing xue	502
+左足三里穴	zuo zu san li xue	502
+瓦楞子	wa leng zi	500
+生附子	sheng fu zi	483
+桔梗甘草湯	jie geng gan cao tang	480
+麻杏薏甘湯	ma xing yi gan tang	480
+排膿湯	pai nong tang	480
+陽起石	yang qi shi	466
+淮山	huai shan	449
+白虎湯證	bai hu tang zheng	447
+白環俞穴	bai huan shu xue	447
+百會穴	bai hui xue	447
+半表半里	ban biao ban li	447
+胞肓穴	bao huang xue	447
+本神穴	ben shen xue	447
+髀關穴	bi guan xue	447
+臂臑穴	bi nao xue	447
+表汗未透	biao han wei tou	447
+表溼熱	biao shi re	447
+表受風邪	biao shou feng xie	447
+表虛	biao xu	447
+表證未解	biao zheng wei jie	447
+秉風穴	bing feng xue	447
+病在少陰和厥陰之間	bing zai shao yin he jue yin zhi jian	447
+步廊穴	bu lang xue	447
+不容穴	bu rong xue	447
+長強穴	chang qiang xue	447
+腸胃溼熱	chang wei shi re	447
+承扶穴	cheng fu xue	447
+承光穴	cheng guang xue	447
+承漿穴	cheng jiang xue	447
+承筋穴	cheng jin xue	447
+承靈穴	cheng ling xue	447
+承滿穴	cheng man xue	447
+承泣穴	cheng qi xue	447
+承山穴	cheng shan xue	447
+瘈脈穴	chi mai xue	447
+尺澤穴	chi ze xue	447
+衝門穴	chong men xue	447
+衝陽穴	chong yang xue	447
+次髎穴	ci liao xue	447
+攢竹穴	cuan zhu xue	447
+大包穴	da bao xue	447
+大柴胡湯證	da chai hu tang zheng	447
+大腸俞穴	da chang shu xue	447
+大都穴	da du xue	447
+大敦穴	da dun xue	447
+大赫穴	da he xue	447
+大橫穴	da heng xue	447
+大巨穴	da ju xue	447
+大陵穴	da ling xue	447
+大迎穴	da ying xue	447
+大鐘穴	da zhong xue	447
+大杼穴	da zhu xue	447
+大椎穴	da zhui xue	447
+帶脈病	dai mai bing	447
+帶脈穴	dai mai xue	447
+膽道阻塞	dan dao zu se	447
+膽結石	dan jie shi	447
+膽俞穴	dan shu xue	447
+膻中穴	dan zhong xue	447
+地倉穴	di cang xue	447
+地機穴	di ji xue	447
+地五會穴	di wu hui xue	447
+犢鼻穴	du bi xue	447
+督脈受阻	du mai shou zu	447
+兌端穴	dui duan xue	447
+耳和髎穴	er he liao xue	447
+二間穴	er jian xue	447
+耳門穴	er men xue	447
+肺不肅降	fei bu su jiang	447
+肺寒	fei han	447
+肺家陰實	fei jia yin shi	447
+肺津不伸	fei jin bu shen	447
+肺氣外散	fei qi wai san	447
+肺熱	fei re	447
+肺縮小	fei suo xiao	447
+肺陽不足	fei yang bu zu	447
+飛揚穴	fei yang xue	447
+肺中溼熱	fei zhong shi re	447
+風池穴	feng chi xue	447
+風府穴	feng fu xue	447
+風寒溼痹	feng han shi bi	447
+風寒束表	feng han shu biao	447
+豐隆穴	feng long xue	447
+風門穴	feng men xue	447
+風溼熱	feng shi re	447
+風市穴	feng shi xue	447
+風痛	feng tong	447
+腹哀穴	fu ai xue	447
+浮白穴	fu bai xue	447
+附分穴	fu fen xue	447
+腹結穴	fu jie xue	447
+復溜穴	fu liu xue	447
+腹膜癌	fu mo ai	447
+浮郄穴	fu qie xue	447
+府舍穴	fu she xue	447
+腹通谷穴	fu tong gu xue	447
+伏兔穴	fu tu xue	447
+扶突穴	fu tu xue	447
+跗陽穴	fu yang xue	447
+肝膽溼熱	gan dan shi re	447
+肝肺交界	gan fei jiao jie	447
+肝積毒素	gan ji du su	447
+肝家溼熱	gan jia shi re	447
+肝瘤	gan liu	447
+肝脾不和	gan pi bu he	447
+肝脾兩虛	gan pi liang xu	447
+肝氣鬱	gan qi yu	447
+肝區損傷	gan qu sun shang	447
+肝損傷	gan sun shang	447
+肝中毒素	gan zhong du su	447
+肝中有毒素	gan zhong you du su	447
+膏肓穴	gao huang xue	447
+膈關穴	ge guan xue	447
+膈俞穴	ge shu xue	447
+更年期	geng nian qi	447
+關衝穴	guan chong xue	447
+關門穴	guan men xue	447
+關元俞穴	guan yuan shu xue	447
+關元穴	guan yuan xue	447
+光明穴	guang ming xue	447
+歸來穴	gui lai xue	447
+過重	guo zhong	447
+寒熱並結	han re bing jie	447
+寒熱夾雜	han re jia za	447
+汗未發透	han wei fa tou	447
+頷厭穴	han yan xue	447
+合陽穴	he yang xue	447
+橫骨穴	heng gu xue	447
+後頂穴	hou ding xue	447
+後天失調	hou tian shi tiao	447
+華蓋穴	hua gai xue	447
+滑肉門穴	hua rou men xue	447
+環跳穴	huan tiao xue	447
+肓門穴	huang men xue	447
+肓俞穴	huang shu xue	447
+會陽穴	hui yang xue	447
+會陰穴	hui yin xue	447
+會宗穴	hui zong xue	447
+魂門穴	hun men xue	447
+急脈穴	ji mai xue	447
+箕門穴	ji men xue	447
+極泉穴	ji quan xue	447
+脊中穴	ji zhong xue	447
+頰車穴	jia che xue	447
+建裏穴	jian li xue	447
+肩髎穴	jian liao xue	447
+間使穴	jian shi xue	447
+肩外俞穴	jian wai shu xue	447
+肩髃穴	jian yu xue	447
+肩貞穴	jian zhen xue	447
+肩中俞穴	jian zhong shu xue	447
+角孫穴	jiao sun xue	447
+交信穴	jiao xin xue	447
+金門穴	jin men xue	447
+金屬過敏	jin shu guo min	447
+筋縮穴	jin suo xue	447
+京骨穴	jing gu xue	447
+經渠穴	jing qu xue	447
+鳩尾穴	jiu wei xue	447
+巨骨穴	ju gu xue	447
+居髎穴	ju liao xue	447
+巨髎穴	ju liao xue	447
+厥陰病	jue yin bing	447
+厥陰俞穴	jue yin shu xue	447
+厥陰證	jue yin zheng	447
+齦交穴	ken jiao xue	447
+孔最穴	kong zui xue	447
+口禾髎穴	kou he liao xue	447
+庫房穴	ku fang xue	447
+崑崙穴	kun lun xue	447
+勞宮穴	lao gong xue	447
+厲兌穴	li dui xue	447
+蠡溝穴	li gou xue	447
+裏寒	li han	447
+裏寒實	li han shi	447
+裏寒溼	li han shi	447
+裏實	li shi	447
+裏溼熱	li shi re	447
+裏虛寒	li xu han	447
+裏真寒證	li zhen han zheng	447
+廉泉穴	lian quan xue	447
+梁門穴	liang men xue	447
+梁丘穴	liang qiu xue	447
+淋巴癌	lin ba ai	447
+靈道穴	ling dao xue	447
+靈墟穴	ling xu xue	447
+漏谷穴	lou gu xue	447
+顱息穴	lu xi xue	447
+絡卻穴	luo que xue	447
+毛孔不開	mao kong bu kai	447
+眉衝穴	mei chong xue	447
+命門穴	ming men xue	447
+瞑眩反應	ming xuan fan ying	447
+目窗穴	mu chuang xue	447
+奶水回逆	nai shui hui ni	447
+奶水累積乳房	nai shui lei ji ru fang	447
+奶水逆流	nai shui ni liu	447
+奶水逆流入肺	nai shui ni liu ru fei	447
+奶水停聚中焦	nai shui ting ju zhong jiao	447
+腦戶穴	nao hu xue	447
+臑會穴	nao hui xue	447
+腦空穴	nao kong xue	447
+臑俞穴	nao shu xue	447
+內庭穴	nei ting xue	447
+膀胱結石	pang guang jie shi	447
+膀胱俞穴	pang guang shu xue	447
+脾病	pi bing	447
+皮下有水	pi xia you shui	447
+脾虛	pi xu	447
+脾陽不足	pi yang bu zu	447
+偏歷穴	pian li xue	447
+魄戶穴	po hu xue	447
+僕參穴	pu can xue	447
+氣衝穴	qi chong xue	447
+氣海俞穴	qi hai shu xue	447
+氣海穴	qi hai xue	447
+氣戶穴	qi hu xue	447
+期門穴	qi men xue	447
+氣舍穴	qi she xue	447
+前頂穴	qian ding xue	447
+前谷穴	qian gu xue	447
+強間穴	qiang jian xue	447
+郄門穴	qie men xue	447
+清冷淵穴	qing leng yuan xue	447
+青靈穴	qing ling xue	447
+丘墟穴	qiu xu xue	447
+曲鬢穴	qu bin xue	447
+曲差穴	qu cha xue	447
+曲骨穴	qu gu xue	447
+曲泉穴	qu quan xue	447
+曲垣穴	qu yuan xue	447
+曲澤穴	qu ze xue	447
+顴髎穴	quan liao xue	447
+缺盆穴	que pen xue	447
+然谷穴	ran gu xue	447
+熱實證	re shi zheng	447
+人迎穴	ren ying xue	447
+乳癌	ru ai	447
+乳中穴	ru zhong xue	447
+三間穴	san jian xue	447
+三焦積溼	san jiao ji shi	447
+三焦俞穴	san jiao shu xue	447
+三陽絡穴	san yang luo xue	447
+三陰交穴	san yin jiao xue	447
+上關穴	shang guan xue	447
+上焦假熱	shang jiao jia re	447
+上焦熱盛	shang jiao re sheng	447
+上焦乳房陰實	shang jiao ru fang yin shi	447
+上焦溼熱	shang jiao shi re	447
+上焦太熱	shang jiao tai re	447
+上焦陽不足	shang jiao yang bu zu	447
+上焦燥熱	shang jiao zao re	447
+上巨虛穴	shang ju xu xue	447
+上廉穴	shang lian xue	447
+上髎穴	shang liao xue	447
+商丘穴	shang qiu xue	447
+商曲穴	shang qu xue	447
+上熱	shang re	447
+上熱下寒	shang re xia han	447
+上脘穴	shang wan xue	447
+上星穴	shang xing xue	447
+商陽穴	shang yang xue	447
+少衝穴	shao chong xue	447
+少府穴	shao fu xue	447
+少腹有瘀	shao fu you yu	447
+少海穴	shao hai xue	447
+少商穴	shao shang xue	447
+少陽病	shao yang bing	447
+少陽頭痛	shao yang tou tong	447
+少陽陽明合病	shao yang yang ming he bing	447
+少陽證	shao yang zheng	447
+少陰病	shao yin bing	447
+少陰脈	shao yin mai	447
+少陰證	shao yin zheng	447
+少澤穴	shao ze xue	447
+神藏穴	shen cang xue	447
+神道穴	shen dao xue	447
+神封穴	shen feng xue	447
+腎家寒溼	shen jia han shi	447
+腎結石	shen jie shi	447
+神闕穴	shen que xue	447
+腎衰竭	shen shuai jie	447
+神堂穴	shen tang xue	447
+神庭穴	shen ting xue	447
+腎虛	shen xu	447
+腎陽不守	shen yang bu shou	447
+腎陽不足	shen yang bu zu	447
+腎陽差	shen yang cha	447
+腎陽上浮	shen yang shang fu	447
+腎陽虛	shen yang xu	447
+腎陰不足	shen yin bu zu	447
+身柱穴	shen zhu xue	447
+食竇穴	shi dou xue	447
+石關穴	shi guan xue	447
+石門穴	shi men xue	447
+溼熱下注	shi re xia zhu	447
+手三里穴	shou san li xue	447
+手三陽經虛症	shou san yang jing xu zheng	447
+手五里穴	shou wu li xue	447
+率谷穴	shuai gu xue	447
+水道穴	shui dao xue	447
+水反侮土	shui fan wu tu	447
+水分穴	shui fen xue	447
+水溝穴	shui gou xue	447
+水泉穴	shui quan xue	447
+水突穴	shui tu xue	447
+四白穴	si bai xue	447
+四瀆穴	si du xue	447
+四滿穴	si man xue	447
+四逆證	si ni zheng	447
+絲竹空穴	si zhu kong xue	447
+素髎穴	su liao xue	447
+宿食在大腸	su shi zai da chang	447
+太溪穴	tai xi xue	447
+太陽病	tai yang bing	447
+太陽中風	tai yang zhong feng	447
+太乙穴	tai yi xue	447
+太陰病	tai yin bing	447
+太淵穴	tai yuan xue	447
+痰氣交阻	tan qi jiao zu	447
+痰飲擾心	tan yin rao xin	447
+痰飲造成抖動	tan yin zao cheng dou dong	447
+陶道穴	tao dao xue	447
+天池穴	tian chi xue	447
+天衝穴	tian chong xue	447
+天窗穴	tian chuang xue	447
+天鼎穴	tian ding xue	447
+天府穴	tian fu xue	447
+天井穴	tian jing xue	447
+天髎穴	tian liao xue	447
+天泉穴	tian quan xue	447
+天容穴	tian rong xue	447
+天樞穴	tian shu xue	447
+天溪穴	tian xi xue	447
+天牖穴	tian you xue	447
+天柱穴	tian zhu xue	447
+天宗穴	tian zong xue	447
+條口穴	tiao kou xue	447
+聽宮穴	ting gong xue	447
+聽會穴	ting hui xue	447
+通裏穴	tong li xue	447
+通天穴	tong tian xue	447
+瞳子髎穴	tong zi liao xue	447
+頭竅陰穴	tou qiao yin xue	447
+頭維穴	tou wei xue	447
+外陵穴	wai ling xue	447
+外丘穴	wai qiu xue	447
+完骨穴	wan gu xue	447
+腕骨穴	wan gu xue	447
+胃倉穴	wei cang xue	447
+維道穴	wei dao xue	447
+胃寒	wei han	447
+胃家寒症	wei jia han zheng	447
+胃家寒證	wei jia han zheng	447
+胃家微寒	wei jia wei han	447
+胃裏寒	wei li han	447
+胃氣回覆	wei qi hui fu	447
+胃氣上逆	wei qi shang ni	447
+胃俞穴	wei shu xue	447
+委陽穴	wei yang xue	447
+胃有溼熱	wei you shi re	447
+胃中溼熱	wei zhong shi re	447
+溫溜穴	wen liu xue	447
+五處穴	wu chu xue	447
+五樞穴	wu shu xue	447
+屋翳穴	wu yi xue	447
+膝關穴	xi guan xue	447
+膝陽關穴	xi yang guan xue	447
+西藥損傷	xi yao sun shang	447
+西藥退癮	xi yao tui yin	447
+俠白穴	xia bai xue	447
+下關穴	xia guan xue	447
+下焦寒實	xia jiao han shi	447
+下焦寒溼	xia jiao han shi	447
+下焦溼熱	xia jiao shi re	447
+下焦瘀血	xia jiao yu xue	447
+下巨虛穴	xia ju xu xue	447
+下廉穴	xia lian xue	447
+下髎穴	xia liao xue	447
+下脘穴	xia wan xue	447
+陷谷穴	xian gu xue	447
+先天不足	xian tian bu zu	447
+小腸寒溼	xiao chang han shi	447
+小腸火不足	xiao chang huo bu zu	447
+小腸俞穴	xiao chang shu xue	447
+小承氣湯證	xiao cheng qi tang zheng	447
+小海穴	xiao hai xue	447
+消濼穴	xiao luo xue	447
+心包積痰	xin bao ji tan	447
+心包有痰溼	xin bao you tan shi	447
+心藏神未復	xin cang shen wei fu	447
+囟會穴	xin hui xue	447
+心火上炎	xin huo shang yan	447
+心氣不伸	xin qi bu shen	447
+心氣不足	xin qi bu zu	447
+心氣鬱結	xin qi yu jie	447
+心熱反逆	xin re fan ni	447
+心腎陽氣補足	xin shen yang qi bu zu	447
+心血不足	xin xue bu zu	447
+心陽不振	xin yang bu zhen	447
+心陽不足	xin yang bu zu	447
+心陽反逆	xin yang fan ni	447
+心陽上浮	xin yang shang fu	447
+心陽上逆	xin yang shang ni	447
+心陽虛	xin yang xu	447
+心已傷	xin yi shang	447
+心陰傷	xin yin shang	447
+心陰虛	xin yin xu	447
+心陰陽俱不足	xin yin yang ju bu zu	447
+胸鄉穴	xiong xiang xue	447
+胸中積痰	xiong zhong ji tan	447
+璇璣穴	xuan ji xue	447
+懸釐穴	xuan li xue	447
+懸顱穴	xuan lu xue	447
+懸樞穴	xuan shu xue	447
+懸鐘穴	xuan zhong xue	447
+血海穴	xue hai xue	447
+血脈神經積痰	xue mai shen jing ji tan	447
+血虛	xue xu	447
+啞門穴	ya men xue	447
+陽白穴	yang bai xue	447
+陽不入陰	yang bu ru yin	447
+陽不足	yang bu zu	447
+陽輔穴	yang fu xue	447
+陽綱穴	yang gang xue	447
+陽谷穴	yang gu xue	447
+陽回頭	yang hui tou	447
+陽交穴	yang jiao xue	447
+陽陵泉穴	yang ling quan xue	447
+陽明病	yang ming bing	447
+陽明腑熱	yang ming fu re	447
+陽明腑實	yang ming fu shi	447
+陽明經熱	yang ming jing re	447
+陽明熱	yang ming re	447
+陽氣不足	yang qi bu zu	447
+陽氣回覆	yang qi hui fu	447
+陽入陰	yang ru yin	447
+陽溪穴	yang xi xue	447
+腰俞穴	yao shu xue	447
+腰陽關穴	yao yang guan xue	447
+液門穴	ye men xue	447
+翳風穴	yi feng xue	447
+意舍穴	yi she xue	447
+譩譆穴	yi xi xue	447
+胰臟癌	yi zang ai	447
+隱白穴	yin bai xue	447
+陰包穴	yin bao xue	447
+陰不入腎	yin bu ru shen	447
+陰都穴	yin dou xue	447
+陰寒	yin han	447
+陰交穴	yin jiao xue	447
+陰廉穴	yin lian xue	447
+陰陵泉穴	yin ling quan xue	447
+殷門穴	yin men xue	447
+陰郄穴	yin qie xue	447
+陰盛陽虛	yin sheng yang xu	447
+陰實	yin shi	447
+陰實入陰	yin shi ru yin	447
+陰市穴	yin shi xue	447
+陰血不足	yin xue bu zu	447
+陰陽分隔	yin yang fen ge	447
+陰陽和	yin yang he	447
+陰陽交爭	yin yang jiao zheng	447
+陰陽決離	yin yang jue li	447
+陰陽平衡	yin yang ping heng	447
+陰陽調和	yin yang tiao he	447
+陰陽未分隔	yin yang wei fen ge	447
+陰陽相抗	yin yang xiang kang	447
+膺窗穴	ying chuang xue	447
+迎香穴	ying xiang xue	447
+湧泉穴	yong quan xue	447
+右卵巢瘤	you luan chao liu	447
+幽門穴	you men xue	447
+右腎變形	you shen bian xing	447
+右腎形不好	you shen xing bu hao	447
+有水飲	you shui yin	447
+俞府穴	yu fu xue	447
+玉堂穴	yu tang xue	447
+瘀血	yu xue	447
+玉枕穴	yu zhen xue	447
+彧中穴	yu zhong xue	447
+淵腋穴	yuan ye xue	447
+雲門穴	yun men xue	447
+燥屎內結	zao shi nei jie	447
+章門穴	zhang men xue	447
+輒筋穴	zhe jin xue	447
+真寒假熱	zhen han jia re	447
+正營穴	zheng ying xue	447
+秩邊穴	zhi bian xue	447
+脂肪肝	zhi fang gan	447
+志室穴	zhi shi xue	447
+至陽穴	zhi yang xue	447
+至陰穴	zhi yin xue	447
+支正穴	zhi zheng xue	447
+中衝穴	zhong chong xue	447
+中瀆穴	zhong du xue	447
+中都穴	zhong du xue	447
+中風後遺症	zhong feng hou yi zheng	447
+中封穴	zhong feng xue	447
+中府穴	zhong fu xue	447
+中隔有水飲	zhong ge you shui yin	447
+中極穴	zhong ji xue	447
+中焦溼熱	zhong jiao shi re	447
+中焦有寒水	zhong jiao you han shui	447
+中髎穴	zhong liao xue	447
+中膂俞穴	zhong lv shu xue	447
+中樞穴	zhong shu xue	447
+中庭穴	zhong ting xue	447
+中注穴	zhong zhu xue	447
+肘髎穴	zhou liao xue	447
+周榮穴	zhou rong xue	447
+築賓穴	zhu bin xue	447
+紫宮穴	zi gong xue	447
+子宮血塊	zi gong xue kuai	447
+自體免疫	zi ti mian yi	447
+足竅陰穴	zu qiao yin xue	447
+足通谷穴	zu tong gu xue	447
+足五里穴	zu wu li xue	447
+足陽明經實症	zu yang ming jing shi zheng	447
+利膈湯	li ge tang	432
+藜蘆甘草湯	li lu gan cao tang	432
+炙鱉甲	zhi bie jia	431
+紫參	zi can	413
+桂枝加葛根湯	gui zhi jia ge gen tang	407
+葛根湯	ge gen tang	382
+芍藥甘草附子湯	shao yao gan cao fu zi tang	382
+白附子	bai fu zi	375
+菖蒲	chang pu	375
+豆豉	dou chi	375
+小麥	xiao mai	375
+銀花	yin hua	375
+安神	an shen	355
+補肝脾	bu gan pi	355
+補後天	bu hou tian	355
+補腎	bu shen	355
+補腎安神	bu shen an shen	355
+補腎陽	bu shen yang	355
+補先天	bu xian tian	355
+補心氣	bu xin qi	355
+補心血	bu xin xue	355
+補血	bu xue	355
+大黃附子細辛湯	da huang fu zi xi xin tang	355
+調月經	diao yue jing	355
+防止奶水回逆	fang zhi nai shui hui ni	355
+甘淡滲利	gan dan shen li	355
+攻堅	gong jian	355
+攻下	gong xia	355
+攻下寒實	gong xia han shi	355
+固表	gu biao	355
+顧肝	gu gan	355
+固腎陽	gu shen yang	355
+固心臟	gu xin zang	355
+固陽溫下焦	gu yang wen xia jiao	355
+和解攻下	he jie gong xia	355
+和解少陽	he jie shao yang	355
+化石	hua shi	355
+活血	huo xue	355
+活血化瘀	huo xue hua yu	355
+健脾去溼	jian pi qu shi	355
+降逆	jiang ni	355
+降逆氣	jiang ni qi	355
+降逆止嘔	jiang ni zhi ou	355
+降胃熱	jiang wei re	355
+解表	jie biao	355
+戒菸	jie yan	355
+開表	kai biao	355
+開肺	kai fei	355
+開竅	kai qiao	355
+開四關	kai si guan	355
+苦溫化溼	ku wen hua shi	355
+寬胸散結	kuan xiong san jie	355
+利膽排石	li dan pai shi	355
+利膈	li ge	355
+利溼	li shi	355
+利水	li shui	355
+斂肺	lian fei	355
+暖肝	nuan gan	355
+暖下焦	nuan xia jiao	355
+排奶水	pai nai shui	355
+排膿	pai nong	355
+潛陽	qian yang	355
+強精補腎	qiang jing bu shen	355
+強心	qiang xin	355
+強心陽	qiang xin yang	355
+清腸胃溼熱	qing chang wei shi re	355
+清膽	qing dan	355
+清肺熱	qing fei re	355
+清肺痰	qing fei tan	355
+清肝	qing gan	355
+清肝解毒	qing gan jie du	355
+清肝溼熱	qing gan shi re	355
+清熱	qing re	355
+清胃熱	qing wei re	355
+清胸中積痰	qing xiong zhong ji tan	355
+清血脈神經積痰	qing xue mai shen jing ji tan	355
+清陽明經熱	qing yang ming jing re	355
+清陽明熱	qing yang ming re	355
+去風	qu feng	355
+去風溼熱	qu feng shi re	355
+祛風止痛	qu feng zhi tong	355
+去寒水	qu han shui	355
+去裏實	qu li shi	355
+去淋巴癌	qu lin ba ai	355
+去實	qu shi	355
+去溼	qu shi	355
+去溼熱	qu shi re	355
+去水飲	qu shui yin	355
+去痰安神	qu tan an shen	355
+祛頭風	qu tou feng	355
+去胃寒	qu wei han	355
+去陰實	qu yin shi	355
+去中焦水飲	qu zhong jiao shui yin	355
+軟堅	ruan jian	355
+軟堅散結	ruan jian san jie	355
+潤肺	run fei	355
+三黃瀉心湯	san huang xie xin tang	355
+升發陽氣	sheng fa yang qi	355
+生津液	sheng jin ye	355
+守肝	shou gan	355
+疏肝	shu gan	355
+疏肝解鬱	shu gan jie yu	355
+調和陰陽	tiao he yin yang	355
+調理更年期	tiao li geng nian qi	355
+通鼻竅	tong bi qiao	355
+通便	tong bian	355
+通督脈	tong du mai	355
+通腑	tong fu	355
+退奶	tui nai	355
+溫經	wen jing	355
+溫經散寒	wen jing san han	355
+溫裏	wen li	355
+溫少陰	wen shao yin	355
+溫腎	wen shen	355
+溫胃散寒	wen wei san han	355
+溫下焦	wen xia jiao	355
+溫下清上	wen xia qing shang	355
+溫陽	wen yang	355
+溫陽化飲	wen yang hua yin	355
+溫陽散寒	wen yang san han	355
+溫陽通便	wen yang tong bian	355
+溫中散寒	wen zhong san han	355
+溫中止嘔	wen zhong zhi ou	355
+行氣	xing qi	355
+宣肺	xuan fei	355
+燥溼	zao shi	355
+治肺寒	zhi fei han	355
+治肺先治肝	zhi fei xian zhi gan	355
+治手臂麻	zhi shou bi ma	355
+制酸降逆	zhi suan jiang ni	355
+壯心陽	zhuang xin yang	355
+滋腎陰	zi shen yin	355
+麻子仁	ma zi ren	335
+生硫磺	sheng liu huang	335
+蘇葉	su ye	335
+紫根	zi gen	335
+百合地黃湯	bai he di huang tang	328
+甘草乾薑湯	gan cao gan jiang tang	328
+麻杏甘石湯	ma xing gan shi tang	328
+烏金丸	wu jin wan	328
+小半夏湯	xiao ban xia tang	328
+大腹皮	da fu pi	314
+粳米	jing mi	314
+半夏秫米湯	ban xia shu mi tang	299
+承氣湯	cheng qi tang	299
+附子湯	fu zi tang	299
+桂枝麻黃各半湯	gui zhi ma huang ge ban tang	299
+麻黃連翹赤小豆湯	ma huang lian qiao chi xiao dou tang	299
+麻杏苡甘湯	ma xing yi gan tang	299
+梔子豉湯	zhi zi shi tang	299
+赤豆	chi dou	291
+赤小豆	chi xiao dou	291
+瓜蔞實	gua lou shi	291
+藜蘆	li lu	291
+葶藶	ting li	291
+紫苑	zi yuan	291
+八味地黃丸	ba wei di huang wan	270
+百合滑石代赭湯	bai he hua shi dai zhe tang	270
+百合滑石散	bai he hua shi san	270
+百合雞子湯	bai he ji zi tang	270
+百合洗方	bai he xi fang	270
+百合知母湯	bai he zhi mu tang	270
+白虎加桂枝湯	bai hu jia gui zhi tang	270
+白虎加人蔘湯	bai hu jia ren shen tang	270
+白虎湯和承氣湯	bai hu tang he cheng qi tang	270
+白通加豬膽汁湯	bai tong jia zhu dan zhi tang	270
+白通湯	bai tong tang	270
+柏葉湯	bai ye tang	270
+半夏麻黃丸	ban xia ma huang wan	270
+半夏乾姜散	ban xia qian jiang san	270
+半夏散及湯	ban xia san ji tang	270
+奔豚湯	ben tun tang	270
+鱉甲煎丸	bie jia jian wan	270
+柴胡桂枝幹薑湯	chai hu gui zhi gan jiang tang	270
+柴胡桂枝湯	chai hu gui zhi tang	270
+柴胡加龍骨牡蠣湯	chai hu jia long gu mu li tang	270
+柴胡加芒硝湯	chai hu jia mang xiao tang	270
+柴胡湯	chai hu tang	270
+赤豆當歸散	chi dou dang gui san	270
+喘者桂枝加厚朴杏子湯	chuan zhe gui zhi jia hou po xing zi tang	270
+大半夏湯	da ban xia tang	270
+大黃附子湯	da huang fu zi tang	270
+大黃甘草湯	da huang gan cao tang	270
+大黃甘遂湯	da huang gan sui tang	270
+大黃黃連瀉心湯	da huang huang lian xie xin tang	270
+大黃硝石湯	da huang xiao shi tang	270
+大黃蟅蟲丸	da huang zhe chong wan	270
+當歸散	dang gui san	270
+當歸芍藥散	dang gui shao yao san	270
+當歸生薑羊肉湯	dang gui sheng jiang yang rou tang	270
+抵當湯	di dang tang	270
+而復蔘湯	er fu can tang	270
+防己茯苓湯	fang ji fu ling tang	270
+茯苓甘草湯	fu ling gan cao tang	270
+茯苓桂枝白朮甘草湯	fu ling gui zhi bai zhu gan cao tang	270
+茯苓四逆湯	fu ling si ni tang	270
+茯苓杏仁甘草湯	fu ling xing ren gan cao tang	270
+茯苓澤瀉湯	fu ling ze xie tang	270
+附子粳米湯	fu zi jing mi tang	270
+附子瀉心湯	fu zi xie xin tang	270
+甘草乾薑茯苓白朮湯	gan cao gan jiang fu ling bai zhu tang	270
+甘草乾薑茯苓術湯	gan cao gan jiang fu ling shu tang	270
+甘草湯	gan cao tang	270
+甘草瀉心湯	gan cao xie xin tang	270
+乾薑附子湯	gan jiang fu zi tang	270
+乾薑黃連黃芩人蔘湯	gan jiang huang lian huang qin ren shen tang	270
+乾薑黃芩黃連人蔘湯	gan jiang huang qin huang lian ren shen tang	270
+甘姜苓術湯	gan jiang ling shu tang	270
+甘遂半夏湯	gan sui ban xia tang	270
+葛根發散	ge gen fa san	270
+葛根黃芩黃連湯	ge gen huang qin huang lian tang	270
+栝蔞牡蠣散	gua lou mu li san	270
+栝蔞瞿麥丸	gua lou qu mai wan	270
+栝蔞薤白白酒湯	gua lou xie bai bai jiu tang	270
+栝蔞薤白半夏湯	gua lou xie bai ban xia tang	270
+桂甘姜棗麻辛附子湯	gui gan jiang zao ma xin fu zi tang	270
+桂枝二麻黃一湯	gui zhi er ma huang yi tang	270
+桂枝附子湯	gui zhi fu zi tang	270
+桂枝甘草湯	gui zhi gan cao tang	270
+桂枝加大黃湯	gui zhi jia da huang tang	270
+桂枝加附子湯	gui zhi jia fu zi tang	270
+桂枝加桂湯	gui zhi jia gui tang	270
+桂枝加黃耆湯	gui zhi jia huang qi tang	270
+桂枝加芍藥湯	gui zhi jia shao yao tang	270
+桂枝去桂加茯苓白朮湯	gui zhi qu gui jia fu ling bai zhu tang	270
+桂枝去芍藥湯類	gui zhi qu shao yao tang lei	270
+桂枝人蔘湯	gui zhi ren shen tang	270
+桂枝生薑枳實湯	gui zhi sheng jiang zhi shi tang	270
+厚朴大黃湯	hou po da huang tang	270
+厚朴麻黃湯	hou po ma huang tang	270
+厚朴七物湯	hou po qi wu tang	270
+黃連湯	huang lian tang	270
+黃耆桂枝五物湯	huang qi gui zhi wu wu tang	270
+黃芪建中湯	huang qi jian zhong tang	270
+黃芩加半夏生薑湯	huang qin jia ban xia sheng jiang tang	270
+黃土湯主黃土湯	huang tu tang zhu huang tu tang	270
+噦者小半夏湯	hui zhe xiao ban xia tang	270
+己椒藶黃丸	ji jiao li huang wan	270
+雞矢白散	ji shi bai san	270
+及湯	ji tang	270
+姜羊肉湯	jiang yang rou tang	270
+膠艾湯	jiao ai tang	270
+膠薑湯	jiao jiang tang	270
+橘皮湯	ju pi tang	270
+橘枳生薑湯	ju zhi sheng jiang tang	270
+狼牙湯	lang ya tang	270
+理中湯	li zhong tang	270
+麻黃附子甘草湯	ma huang fu zi gan cao tang	270
+麻黃附子湯	ma huang fu zi tang	270
+麻黃連軺赤小豆湯	ma huang lian yao chi xiao dou tang	270
+麻黃升麻湯	ma huang sheng ma tang	270
+麻黃杏仁甘草石膏湯	ma huang xing ren gan cao shi gao tang	270
+麻仁丸	ma ren wan	270
+木防己湯	mu fang ji tang	270
+蒲灰散	pu hui san	270
+乾姜人蔘半夏丸	qian jiang ren shen ban xia wan	270
+人蔘湯	ren shen tang	270
+蛇牀子散	she chuang zi san	270
+生薑半夏湯	sheng jiang ban xia tang	270
+生薑是散寒把寒散	sheng jiang shi san han ba han san	270
+生薑瀉心湯	sheng jiang xie xin tang	270
+升麻鱉甲湯	sheng ma bie jia tang	270
+實梔子豉湯	shi zhi zi shi tang	270
+蜀漆散	shu qi san	270
+四逆加人蔘湯	si ni jia ren shen tang	270
+桃花湯	tao hua tang	270
+天雄散	tian xiong san	270
+條文及豬苓散	tiao wen ji zhu ling san	270
+葶藶大棗瀉肺湯	ting li da zao xie fei tang	270
+通脈四逆加豬膽汁湯	tong mai si ni jia zhu dan zhi tang	270
+通脈四逆湯	tong mai si ni tang	270
+爲有水十棗湯	wei you shui shi zao tang	270
+烏頭赤石脂丸	wu tou chi shi zhi wan	270
+烏頭湯	wu tou tang	270
+下血者桃花湯	xia xue zhe tao hua tang	270
+下瘀血湯	xia yu xue tang	270
+小半夏加茯苓湯	xiao ban xia jia fu ling tang	270
+硝石礬石散	xiao shi fan shi san	270
+瀉心湯	xie xin tang	270
+新加湯	xin jia tang	270
+旋覆代赭石湯	xuan fu dai zhe shi tang	270
+旋覆花湯	xuan fu hua tang	270
+旋覆湯	xuan fu tang	270
+陽旦湯	yang dan tang	270
+宜大承氣湯	yi da cheng qi tang	270
+宜桂枝加白虎湯	yi gui zhi jia bai hu tang	270
+宜桂枝加黃耆湯	yi gui zhi jia huang qi tang	270
+宜十棗十棗湯	yi shi zao shi zao tang	270
+宜下瘀血湯	yi xia yu xue tang	270
+薏苡附子敗醬散	yi yi fu zi bai jiang san	270
+薏苡附子散	yi yi fu zi san	270
+薏苡散	yi yi san	270
+越婢加術湯	yue bi jia shu tang	270
+皂莢丸	zao jia wan	270
+澤漆湯	ze qi tang	270
+澤瀉湯	ze xie tang	270
+枳實芍藥散	zhi shi shao yao san	270
+枳實梔子豉湯	zhi shi zhi zi shi tang	270
+枳術湯	zhi shu tang	270
+蜘蛛散	zhi zhu san	270
+梔子厚朴枳實湯	zhi zi hou po zhi shi tang	270
+豬膚湯	zhu fu tang	270
+豬苓散	zhu ling san	270
+豬苓湯和五苓散	zhu ling tang he wu ling san	270
+竹皮大丸	zhu pi da wan	270
+竹葉湯	zhu ye tang	270
+紫蔘湯	zi can tang	270
+左下方	zuo xia fang	270
+白殭蠶	bai jiang can	268
+勾陳	gou chen	268
+葦莖	wei jing	268
+竹葉	zhu ye	268
+巴戟	ba ji	243
+百草霜	bai cao shuang	243
+白堊	bai e	243
+白瓜子	bai gua zi	243
+白蒿	bai hao	243
+白棘	bai ji	243
+敗醬	bai jiang	243
+白膠	bai jiao	243
+白頸蚯蚓	bai jing qiu yin	243
+白斂	bai lian	243
+白馬莖	bai ma jing	243
+白青	bai qing	243
+柏實	bai shi	243
+白石英	bai shi ying	243
+白兔藿	bai tu huo	243
+白薇	bai wei	243
+白鮮皮	bai xian pi	243
+柏葉	bai ye	243
+白英	bai ying	243
+斑蟊	ban mao	243
+貝母	bei mu	243
+貝子	bei zi	243
+彼子	bi zi	243
+扁青	bian qing	243
+別羈	bie ji	243
+檗木	bo mu	243
+草蒿	cao hao	243
+曾青	ceng qing	243
+昌蒲	chang pu	243
+長石	chang shi	243
+赤箭	chi jian	243
+充蔚子	chong wei zi	243
+樗雞	chu ji	243
+茈胡	ci hu	243
+雌黃	ci huang	243
+慈石	ci shi	243
+蔥實	cong shi	243
+大豆黃卷	da dou huang juan	243
+大戟	da ji	243
+代赭	dai zhe	243
+丹砂	dan sha	243
+丹雄雞	dan xiong ji	243
+燈芯草	deng xin cao	243
+地膽	di dan	243
+地膚子	di fu zi	243
+冬灰	dong hui	243
+冬葵子	dong kui zi	243
+杜若	du ruo	243
+發髲	fa bi	243
+防葵	fang kui	243
+蜚蠊	fei lian	243
+飛廉	fei lian	243
+蜚虻	fei meng	243
+粉鍚	fen yang	243
+腐婢	fu bi	243
+膚青	fu qing	243
+伏翼	fu yi	243
+蓋草	gai cao	243
+乾地黃	gan di huang	243
+甘李根白皮	gan li gen bai pi	243
+乾漆	gan qi	243
+槀本	gao ben	243
+狗脊	gou ji	243
+枸杞	gou qi	243
+鉤吻	gou wen	243
+姑活	gu huo	243
+古南	gu nan	243
+羖羊角	gu yang jiao	243
+瓜蒂	gua di	243
+瓜簍根	gua lou gen	243
+雚菌	guan jun	243
+鬼臼	gui jiu	243
+蝦蟆	ha ma	243
+海蛤	hai ha	243
+合歡	he huan	243
+訶黎勒	he li lei	243
+恆山	heng shan	243
+紅棗	hong zao	243
+胡麻	hu ma	243
+虎掌	hu zhang	243
+淮木	huai mu	243
+槐實	huai shi	243
+黃環	huang huan	243
+黃明膠	huang ming jiao	243
+黃耆	huang qi	243
+蒺藜子	ji li zi	243
+雞矢白	ji shi bai	243
+雞頭實	ji tou shi	243
+積雪草	ji xue cao	243
+雞子黃	ji zi huang	243
+假蘇	jia su	243
+景天	jing tian	243
+鞠華	ju hua	243
+橘柚	ju you	243
+卷柏	juan bai	243
+爵牀	jue chuang	243
+菌桂	jun gui	243
+孔公孽	kong gong nie	243
+空青	kong qing	243
+苦菜	ku cai	243
+苦瓠	ku hu	243
+蛞蝓	kuo yu	243
+蘭草	lan cao	243
+藍實	lan shi	243
+莨菪子	lang dang zi	243
+狼毒	lang du	243
+雷丸	lei wan	243
+理石	li shi	243
+蠡實	li shi	243
+蠡魚	li yu	243
+鯉魚膽	li yu dan	243
+楝實	lian shi	243
+蓼實	liao shi	243
+藺茹	lin ru	243
+六畜毛蹄甲	liu chu mao ti jia	243
+柳花	liu hua	243
+龍膽	long dan	243
+龍眼	long yan	243
+螻蛄	lou gu	243
+漏蘆	lou lu	243
+露蜂房	lu feng fang	243
+鹿藿	lu huo	243
+滷鹹	lu xian	243
+陸英	lu ying	243
+欒花	luan hua	243
+絡石	luo shi	243
+馬刀	ma dao	243
+麻蕡	ma fen	243
+馬陸	ma lu	243
+馬先蒿	ma xian hao	243
+麥門冬	mai men dong	243
+麥芽糖	mai ya tang	243
+蔓椒	man jiao	243
+蔓荊實	man jing shi	243
+莽草	mang cao	243
+茅根	mao gen	243
+梅實	mei shi	243
+蜜蠟	mi la	243
+密陀僧	mi tuo seng	243
+蘼蕪	mi wu	243
+麋脂	mi zhi	243
+牡丹	mu dan	243
+牡狗陰莖	mu gou yin jing	243
+牡桂	mu gui	243
+木蘭	mu lan	243
+木虻	mu meng	243
+南柴胡	nan chai hu	243
+涅石	nie shi	243
+凝水石	ning shui shi	243
+牛扁	niu bian	243
+牛角鰓	niu jiao sai	243
+女青	nv qing	243
+女菀	nv wan	243
+女萎	nv wei	243
+女貞實	nv zhen shi	243
+藕實莖	ou shi jing	243
+蓬蘽	peng lei	243
+蒲萄	pu tao	243
+樸消	pu xiao	243
+蠐螬	qi cao	243
+鉛丹	qian dan	243
+茜根	qian gen	243
+蜣螂	qiang lang	243
+翹根	qiao gen	243
+秦椒	qin jiao	243
+秦皮	qin pi	243
+青琅玕	qing lang gan	243
+青蘘	qing rang	243
+青葙子	qing xiang zi	243
+青鹽	qing yan	243
+芎窮	qiong qiong	243
+屈草	qu cao	243
+雀甕	que weng	243
+蕘花	rao hua	243
+肉鬆容	rou song rong	243
+蕤核	rui he	243
+桑根白皮	sang gen bai pi	243
+桑蜱蛸	sang pi shao	243
+桑上寄生	sang shang ji sheng	243
+沙蔘	sha shen	243
+商陸	shang lu	243
+芍藥	shao yao	243
+蛇含	she han	243
+蛇蛻	she tui	243
+生甘草	sheng gan cao	243
+石蠶	shi can	243
+石長生	shi chang sheng	243
+石膽	shi dan	243
+石斛	shi hu	243
+石灰	shi hui	243
+石硫黃	shi liu huang	243
+石龍芻	shi long chu	243
+石龍芮	shi long rui	243
+石龍子	shi long zi	243
+石蜜	shi mi	243
+蓍實	shi shi	243
+石葦	shi wei	243
+石鐘乳	shi zhong ru	243
+鼠婦	shu fu	243
+蜀椒	shu jiao	243
+鼠李	shu li	243
+黍米	shu mi	243
+蜀漆	shu qi	243
+蜀羊泉	shu yang quan	243
+署豫	shu yu	243
+水萍	shui ping	243
+水斳	shui qin	243
+水蘇	shui su	243
+水銀	shui yin	243
+蒴翟細葉	shuo di xi ye	243
+松蘿	song luo	243
+松脂	song zhi	243
+溲疏	sou shu	243
+粟米	su mi	243
+酸漿	suan jiang	243
+酸棗	suan zao	243
+太一餘糧	tai yi yu liang	243
+桃核仁	tao he ren	243
+天門冬	tian men dong	243
+天名精	tian ming jing	243
+天鼠屎	tian shu shi	243
+甜杏仁	tian xing ren	243
+天雄	tian xiong	243
+鐵精	tie jing	243
+桐葉	tong ye	243
+豚卵	tun luan	243
+鮀魚甲	tuo yu jia	243
+王瓜	wang gua	243
+王孫	wang sun	243
+衛矛	wei mao	243
+蝟皮	wei pi	243
+薇銜	wei xian	243
+文蛤	wen ge	243
+烏韭	wu jiu	243
+烏頭	wu tou	243
+蕪荑	wu yi	243
+烏賊魚骨	wu zei yu gu	243
+枲耳實	xi er shi	243
+犀角	xi jiao	243
+析蓂子	xi ming zi	243
+莧實	xian shi	243
+香蒲	xiang pu	243
+消石	xiao shi	243
+蠍子	xie zi	243
+新絳	xin jiang	243
+杏核仁	xing he ren	243
+熊脂	xiong zhi	243
+徐長卿	xu zhang qing	243
+旋復花	xuan fu hua	243
+旋華	xuan hua	243
+牙子	ya zi	243
+雁肪	yan fang	243
+奄閭子	yan lv zi	243
+燕屎	yan shi	243
+羊桃	yang tao	243
+羊蹄	yang ti	243
+羊躑躅	yang zhi zhu	243
+藥實根	yao shi gen	243
+夜交藤	ye jiao teng	243
+飴糖	yi tang	243
+翳螉	yi weng	243
+衣魚	yi yu	243
+殷孽	yin nie	243
+茵芋	yin yu	243
+螢火	ying huo	243
+營實	ying shi	243
+榆皮	yu pi	243
+玉泉	yu quan	243
+礜石	yu shi	243
+禹餘糧	yu yu liang	243
+鳶尾	yuan wei	243
+雲母	yun mu	243
+雲實	yun shi	243
+竈心土	zao xin tu	243
+蚤休	zao xiu	243
+澤漆	ze qi	243
+蚱蟬	zha chan	243
+蟅蟲	zhe chong	243
+蔗糖	zhe tang	243
+蜘蛛	zhi zhu	243
+梓白皮	zi bai pi	243
+紫石英	zi shi ying	243
+紫蘇	zi su	243
+紫葳	zi wei	243
+斑禿簡易外塗偏方	ban tu jian yi wai tu pian fang	200
+產後調養	chan hou tiao yang	200
+刀片嗓子	dao pian sang zi	200
+肺結節	fei jie jie	200
+灰指甲	hui zhi jia	200
+甲溝炎	jia gou yan	200
+久坐腰痛	jiu zuo yao tong	200
+皮下脂肪瘤外塗	pi xia zhi fang liu wai tu	200
+清肺排毒湯	qing fei pai du tang	200
+事媽們和路怒症	shi ma men he lu nu zheng	200
+外傷和燙傷	wai shang he tang shang	200
+外用美容祛斑	wai yong mei rong qu ban	200
+蕁麻疹	xun ma zhen	200
+益氣聰明湯	yi qi cong ming tang	200
+治胃病的萬能公式	zhi wei bing de wan neng gong shi	200
+巴金森氏症	ba jin sen shi zheng	178
+白髮	bai fa	178
+白內障輕微	bai nei zhang qing wei	178
+白頭髮	bai tou fa	178
+半夜盜汗	ban ye dao han	178
+半夜肚子餓	ban ye du zi e	178
+半夜後下半身冷	ban ye hou xia ban shen leng	178
+背椎痛	bei chui tong	178
+背後生疣	bei hou sheng you	178
+背痛	bei tong	178
+鼻竇問題	bi dou wen ti	178
+閉經	bi jing	178
+鼻涕多	bi ti duo	178
+鼻吸困難	bi xi kun nan	178
+鼻炎	bi yan	178
+鼻咽癌	bi yan ai	178
+鼻炎好	bi yan hao	178
+鼻炎很重	bi yan hen zhong	178
+便祕	bian mi	178
+便祕一星期一次	bian mi yi xing qi yi ci	178
+便血	bian xie	178
+表現	biao xian	178
+脖子生癬	bo zi sheng xuan	178
+脖子酸	bo zi suan	178
+不安腿	bu an tui	178
+不常餓	bu chang e	178
+不服西藥	bu fu xi yao	178
+不流汗	bu liu han	178
+不想吐	bu xiang tu	178
+不易出汗	bu yi chu han	178
+不易入眠	bu yi ru mian	178
+不易入睡	bu yi ru shui	178
+不孕	bu yun	178
+不自主抽動	bu zi zhu chou dong	178
+餐後脹氣	can hou zhang qi	178
+腸鳴	chang ming	178
+腸鳴多	chang ming duo	178
+長期氣喘	chang qi qi chuan	178
+潮熱	chao re	178
+晨起累	chen qi lei	178
+晨起嘔感	chen qi ou gan	178
+尺部無脈	chi bu wu mai	178
+抽筋	chou jin	178
+出汗較多	chu han jiao duo	178
+喘清痰	chuan qing tan	178
+脣內水皰	chun nei shui pao	178
+春秋鼻炎重	chun qiu bi yan zhong	178
+脣腫	chun zhong	178
+寸關有脈且數	cun guan you mai qie shu	178
+寸脈沉無力	cun mai chen wu li	178
+寸脈大於尺脈	cun mai da yu chi mai	178
+痤瘡樣紅色小顆粒	cuo chuang yang hong se xiao ke li	178
+大便不規則	da bian bu gui ze	178
+大便不盡出	da bian bu jin chu	178
+大便二日一行	da bian er ri yi xing	178
+大便很好	da bian hen hao	178
+大便每日行	da bian mei ri xing	178
+大便祕	da bian mi	178
+大便淺咖啡色	da bian qian ka fei se	178
+大便仍有祕	da bian reng you mi	178
+大便如鞭	da bian ru bian	178
+大便三天一次	da bian san tian yi ci	178
+大便稍利	da bian shao li	178
+大便時不易出	da bian shi bu yi chu	178
+大便時隔日	da bian shi ge ri	178
+大便時每日一次時隔日	da bian shi mei ri yi ci shi ge ri	178
+大便未盡出	da bian wei jin chu	178
+大便稀	da bian xi	178
+大便一日二次	da bian yi ri er ci	178
+大便正常	da bian zheng chang	178
+大腸癌	da chang ai	178
+打嗝	da ge	178
+打鼾	da han	178
+打噴嚏	da pen ti	178
+帶脈腰痛	dai mai yao tong	178
+帶下	dai xia	178
+膽結石疼痛	dan jie shi teng tong	178
+但欲寐	dan yu mei	178
+盜汗	dao han	178
+盜汗很少	dao han hen shao	178
+低燒	di shao	178
+低血糖	di xue tang	178
+動物敏感	dong wu min gan	178
+肚臍痛	du qi tong	178
+短氣	duan qi	178
+對寵物過敏	dui chong wu guo min	178
+多發性骨髓瘤	duo fa xing gu sui liu	178
+多夢	duo meng	178
+惡風	e feng	178
+惡寒足冷	e han zu leng	178
+額頭熱	e tou re	178
+額頭腫瘤切除術後	e tou zhong liu qie chu shu hou	178
+額小溫	e xiao wen	178
+噁心	e xin	178
+噁心嘔吐	e xin ou tu	178
+耳鳴	er ming	178
+耳重聽	er zhong ting	178
+發熱惡寒	fa re e han	178
+發育不佳	fa yu bu jia	178
+飯後氣逆	fan hou qi ni	178
+飯後胃不痛	fan hou wei bu tong	178
+飯後胃痛	fan hou wei tong	178
+肺癌	fei ai	178
+肺部灼熱感	fei bu zhuo re gan	178
+非常不易出汗	fei chang bu yi chu han	178
+腹水	fu shui	178
+腹脹腹痛	fu zhang fu tong	178
+浮腫	fu zhong	178
+腹中水聲	fu zhong shui sheng	178
+肝斑	gan ban	178
+感覺身溫正常	gan jue shen wen zheng chang	178
+肝區受損	gan qu shou sun	178
+肝區有褐點	gan qu you he dian	178
+肝區有黃點	gan qu you huang dian	178
+乾眼症	gan yan zheng	178
+肝硬化	gan ying hua	178
+肝指數升高	gan zhi shu sheng gao	178
+高膽固醇	gao dan gu chun	178
+高熱大渴	gao re da ke	178
+高血壓	gao xue ya	178
+高血壓長期服用西藥	gao xue ya chang qi fu yong xi yao	178
+高血脂	gao xue zhi	178
+更年期身熱	geng nian qi shen re	178
+關節冷冰	guan jie leng bing	178
+關節痛	guan jie tong	178
+過敏引起氣喘	guo min yin qi qi chuan	178
+汗出減少	han chu jian shao	178
+喝酒過量	he jiu guo liang	178
+黑色宿便	hei se su bian	178
+喉幹	hou gan	178
+後肩胛骨痛	hou jian jia gu tong	178
+後腦酸	hou nao suan	178
+喉痛	hou tong	178
+後項強	hou xiang qiang	178
+喉有梗物	hou you geng wu	178
+呼吸短	hu xi duan	178
+呼吸困難	hu xi kun nan	178
+環跳肌肉萎縮	huan tiao ji rou wei suo	178
+環跳痛	huan tiao tong	178
+黃昏倦怠	huang hun juan dai	178
+黃昏臉紅	huang hun lian hong	178
+昏倒時嘔吐更重	hun dao shi ou tu geng zhong	178
+昏眩沒了	hun xuan mei le	178
+肌肉瞤動	ji rou run dong	178
+肌肉萎縮	ji rou wei suo	178
+記憶不好	ji yi bu hao	178
+脊柱腫瘤	ji zhu zhong liu	178
+甲狀腺稍腫	jia zhuang xian shao zhong	178
+肩膀痛	jian bang tong	178
+肩不舉	jian bu ju	178
+漸凍人	jian dong ren	178
+減肥	jian fei	178
+見光則吐	jian guang ze tu	178
+肩項背痛	jian xiang bei tong	178
+肩項強	jian xiang qiang	178
+腳抽筋	jiao chou jin	178
+腳冷	jiao leng	178
+焦慮	jiao lv	178
+解尿刺痛	jie niao ci tong	178
+近兩月沒來月經	jin liang yue mei lai yue jing	178
+緊張想吐想尿	jin zhang xiang tu xiang niao	178
+頸部腫塊稍軟	jing bu zhong kuai shao ruan	178
+頸部腫塊縮小	jing bu zhong kuai suo xiao	178
+經期不規律	jing qi bu gui lv	178
+經期感冒	jing qi gan mao	178
+精神較差	jing shen jiao cha	178
+精子太稀	jing zi tai xi	178
+沮喪	ju sang	178
+倦怠	juan dai	178
+倦怠沮喪	juan dai ju sang	178
+倦怠無力	juan dai wu li	178
+絕經延遲	jue jing yan chi	178
+咳嗽	ke sou	178
+咳嗽無痰	ke sou wu tan	178
+咳嗽有痰咳不出	ke sou you tan ke bu chu	178
+咳痰喉癢	ke tan hou yang	178
+口齒不清	kou chi bu qing	178
+口臭	kou chou	178
+口角發炎	kou jiao fa yan	178
+口角炎	kou jue yan	178
+口渴	kou ke	178
+口渴多	kou ke duo	178
+口渴多溫飲	kou ke duo wen yin	178
+口渴還好	kou ke hai hao	178
+口渴減少	kou ke jian shao	178
+口渴冷飲	kou ke leng yin	178
+口渴尚好	kou ke shang hao	178
+口渴無	kou ke wu	178
+口渴喜冰水	kou ke xi bing shui	178
+口渴喜嚼冰塊	kou ke xi jue bing kuai	178
+口渴喜冷飲	kou ke xi leng yin	178
+口渴喜溫飲	kou ke xi wen yin	178
+口渴一直渴	kou ke yi zhi ke	178
+口渴有	kou ke you	178
+口渴重喜冷飲	kou ke zhong xi leng yin	178
+口苦	kou ku	178
+類風溼	lei feng shi	178
+類似妊娠紋	lei si ren shen wen	178
+理解力差	li jie li cha	178
+臉頰蝴蝶斑	lian jia hu die ban	178
+臉頰蝴蝶斑退	lian jia hu die ban tui	178
+流鼻水	liu bi shui	178
+流鼻血	liu bi xue	178
+流眼淚	liu yan lei	178
+卵巢瘤	luan chao liu	178
+落髮	luo fa	178
+落髮多	luo fa duo	178
+麻木	ma mu	178
+脈沉緩有力	mai chen huan you li	178
+脈大有力	mai da you li	178
+脈浮	mai fu	178
+脈附骨	mai fu gu	178
+脈浮緩	mai fu huan	178
+脈浮稍洪	mai fu shao hong	178
+脈洪大	mai hong da	178
+脈洪大浮	mai hong da fu	178
+脈洪大浮數中空	mai hong da fu shu zhong kong	178
+脈洪緩有力	mai hong huan you li	178
+脈洪數無力	mai hong shu wu li	178
+脈洪有力	mai hong you li	178
+脈緩有力	mai huan you li	178
+脈芤	mai kou	178
+脈稍數	mai shao shu	178
+脈稍弦數	mai shao xian shu	178
+脈沈細小無力	mai shen xi xiao wu li	178
+脈數有力	mai shu you li	178
+脈微時有時無	mai wei shi you shi wu	178
+脈細無力	mai xi wu li	178
+脈細小無力	mai xi xiao wu li	178
+脈弦數無力	mai xian shu wu li	178
+脈弦數有力	mai xian shu you li	178
+脈弦有水	mai xian you shui	178
+脈小細緩	mai xiao xi huan	178
+脈虛數	mai xu shu	178
+脈虛數弦無力	mai xu shu xian wu li	178
+慢性成長癌	man xing cheng zhang ai	178
+慢性盲腸炎	man xing mang chang yan	178
+眉棱骨痛	mei leng gu tong	178
+面部紅斑	mian bu hong ban	178
+面赤	mian chi	178
+面紅	mian hong	178
+面冷	mian leng	178
+面熱	mian re	178
+命門痛	ming men tong	178
+磨牙	mo ya	178
+難以入睡	nan yi ru shui	178
+腦瘤	nao liu	178
+尿急	niao ji	178
+尿酸	niao suan	178
+牛皮癬	niu pi xuan	178
+偶爾口渴	ou er kou ke	178
+怕風怕冷	pa feng pa leng	178
+怕冷	pa leng	178
+排氣	pai qi	178
+排氣多	pai qi duo	178
+排氣少	pai qi shao	178
+膀胱癌術後	pang guang ai shu hou	178
+疲憊	pi bei	178
+皮膚薄易破裂	pi fu bao yi po lie	178
+皮膚過敏	pi fu guo min	178
+皮膚紅疹	pi fu hong zhen	178
+皮膚癤子	pi fu jie zi	178
+皮膚易破	pi fu yi po	178
+疲勞	pi lao	178
+皮下囊腫	pi xia nang zhong	178
+皮癢紅疹	pi yang hong zhen	178
+偏頭痛	pian tou tong	178
+頻尿	pin niao	178
+平衡不穩	ping heng bu wen	178
+氣喘	qi chuan	178
+前額頭痛	qian e tou tong	178
+情緒好轉	qing xu hao zhuan	178
+曲身走路挺不直	qu shen zou lu ting bu zhi	178
+全身都冷時又熱	quan shen dou leng shi you re	178
+全身緊繃	quan shen jin beng	178
+全身熱	quan shen re	178
+全身水腫	quan shen shui zhong	178
+缺鐵性貧血	que tie xing pin xue	178
+人工流產	ren gong liu chan	178
+人很疲倦	ren hen pi juan	178
+人迎脈明顯跳動	ren ying mai ming xian tiao dong	178
+乳癌復發	ru ai fu fa	178
+乳房硬塊	ru fang ying kuai	178
+乳房腫塊	ru fang zhong kuai	178
+如砂子磨擦感	ru sha zi mo ca gan	178
+乳頭擠黑色液體	ru tou ji hei se ye ti	178
+三叉神經痛	san cha shen jing tong	178
+上半身熱下半身冷	shang ban shen re xia ban shen leng	178
+上腹緊	shang fu jin	178
+傷口出血	shang kou chu xie	178
+上樓喘	shang lou chuan	178
+尚能食且放屁	shang neng shi qie fang pi	178
+少放屁	shao fang pi	178
+舌白溼紅幹	she bai shi hong gan	178
+舌白溼厚	she bai shi hou	178
+舌淡白乾	she dan bai gan	178
+舌淡白紅	she dan bai hong	178
+舌淡白紅幹	she dan bai hong gan	178
+舌淡白黃	she dan bai huang	178
+舌淡白黃幹	she dan bai huang gan	178
+舌淡白溼	she dan bai shi	178
+舌淡紅白	she dan hong bai	178
+舌淡紅幹	she dan hong gan	178
+舌淡紅苔薄	she dan hong tai bao	178
+舌淡黃白厚	she dan huang bai hou	178
+舌淡黃白溼	she dan huang bai shi	178
+舌淡黃幹	she dan huang gan	178
+舌淡黃紅溼	she dan huang hong shi	178
+舌淡黃紅有裂痕	she dan huang hong you lie hen	178
+舌淡黃溼	she dan huang shi	178
+舌淡黃溼裂痕	she dan huang shi lie hen	178
+舌肥大	she fei da	178
+舌根有地圖舌	she gen you di tu she	178
+攝護腺結石	she hu xian jie shi	178
+舌黃幹	she huang gan	178
+舌黃幹稍厚	she huang gan shao hou	178
+舌黃厚幹	she huang hou gan	178
+舌黃溼	she huang shi	178
+舌黃溼厚	she huang shi hou	178
+舌黃溼裂痕	she huang shi lie hen	178
+舌裂紋多	she lie wen duo	178
+舌麻	she ma	178
+舌如干橘子	she ru gan ju zi	178
+舌稍黃有裂紋	she shao huang you lie wen	178
+舌生瘡	she sheng chuang	178
+舌苔黃溼厚	she tai huang shi hou	178
+舌形扁	she xing bian	178
+身很熱感	shen hen re gan	178
+身黃	shen huang	178
+腎結石點反應	shen jie shi dian fan ying	178
+身冷	shen leng	178
+身冷手熱	shen leng shou re	178
+腎脈重按則無	shen mai zhong an ze wu	178
+身熱	shen re	178
+身熱多汗	shen re duo han	178
+身熱退	shen re tui	178
+身瞤動	shen run dong	178
+腎上腺腫瘤術後	shen shang xian zhong liu shu hou	178
+身時出汗皮溼	shen shi chu han pi shi	178
+身時熱時冷	shen shi re shi leng	178
+腎衰	shen shuai	178
+身體冷	shen ti leng	178
+身體熱	shen ti re	178
+身體時冷時熱	shen ti shi leng shi re	178
+身體時有熱感	shen ti shi you re gan	178
+身體無寒熱	shen ti wu han re	178
+腎痛	shen tong	178
+身溫偶而身熱	shen wen ou er shen re	178
+身溫正常	shen wen zheng chang	178
+身燥熱	shen zao re	178
+身腫	shen zhong	178
+聲啞	sheng ya	178
+食道生感	shi dao sheng gan	178
+食道中間痛	shi dao zhong jian tong	178
+時好時麻	shi hao shi ma	178
+食後噯氣	shi hou ai qi	178
+食後腹脹	shi hou fu zhang	178
+食後脹氣	shi hou zhang qi	178
+視力變差	shi li bian cha	178
+視力好轉	shi li hao zhuan	178
+失眠	shi mian	178
+失眠煩躁	shi mian fan zao	178
+手冰	shou bing	178
+手抖	shou dou	178
+手關節疼痛	shou guan jie teng tong	178
+手關節痛	shou guan jie tong	178
+手冷	shou leng	178
+手冷額熱	shou leng e re	178
+手冷腫	shou leng zhong	178
+手涼額溫	shou liang e wen	178
+手麻	shou ma	178
+手皮稍粗不夠潤澤	shou pi shao cu bu gou run ze	178
+手熱額熱	shou re e re	178
+手稍涼額稍熱	shou shao liang e shao re	178
+手溫頭熱手背涼	shou wen tou re shou bei liang	178
+手掌紅且手上皮膚乾燥	shou zhang hong qie shou shang pi fu gan zao	178
+手掌黃	shou zhang huang	178
+手掌硬筋	shou zhang ying jin	178
+手指冰	shou zhi bing	178
+手指尖冷	shou zhi jian leng	178
+手指麻	shou zhi ma	178
+手指手腕關節嚴重變形	shou zhi shou wan guan jie yan zhong bian xing	178
+手足冰冷	shou zu bing leng	178
+手足多冷	shou zu duo leng	178
+手足冷	shou zu leng	178
+手足溫額涼	shou zu wen e liang	178
+手足溫熱	shou zu wen re	178
+手足心乾燥熱出汗	shou zu xin gan zao re chu han	178
+摔倒兩次	shuai dao liang ci	178
+雙側腰眼痛	shuang ce yao yan tong	178
+雙腳跟痛	shuang jiao gen tong	178
+雙肋痛	shuang le tong	178
+雙腿仍無力	shuang tui reng wu li	178
+雙牙關痛	shuang ya guan tong	178
+雙眼無神	shuang yan wu shen	178
+雙肘腫大	shuang zhou zhong da	178
+雙足背冷	shuang zu bei leng	178
+雙足冰	shuang zu bing	178
+雙足較冷	shuang zu jiao leng	178
+雙足冷	shuang zu leng	178
+雙足冷冰	shuang zu leng bing	178
+雙足冷且麻木	shuang zu leng qie ma mu	178
+雙足冷手溫	shuang zu leng shou wen	178
+雙足冷雙手很熱	shuang zu leng shuang shou hen re	178
+雙足熱	shuang zu re	178
+雙足仍稍冷	shuang zu reng shao leng	178
+雙足仍有冷	shuang zu reng you leng	178
+雙足稍冷	shuang zu shao leng	178
+雙足手皆冷	shuang zu shou jie leng	178
+雙足溫	shuang zu wen	178
+雙足溫許多	shuang zu wen xu duo	178
+雙足溫有時足趾麻	shuang zu wen you shi zu zhi ma	178
+雙足溫正常	shuang zu wen zheng chang	178
+睡不飽	shui bu bao	178
+睡不好	shui bu hao	178
+睡不深	shui bu shen	178
+睡好可通霄	shui hao ke tong xiao	178
+睡好些	shui hao xie	178
+睡眠不好	shui mian bu hao	178
+睡眠不佳	shui mian bu jia	178
+睡眠差	shui mian cha	178
+睡眠好	shui mian hao	178
+睡眠好轉	shui mian hao zhuan	178
+睡眠很好	shui mian hen hao	178
+睡眠進步	shui mian jin bu	178
+睡眠仍時醒	shui mian reng shi xing	178
+睡眠因頻尿無法睡通宵	shui mian yin pin niao wu fa shui tong xiao	178
+睡時身冷	shui shi shen leng	178
+睡時身熱	shui shi shen re	178
+睡時無寒熱	shui shi wu han re	178
+說話不清	shuo hua bu qing	178
+說話仍慢	shuo hua reng man	178
+說夢話	shuo meng hua	178
+思慮無法集中	si lv wu fa ji zhong	178
+四肢無力	si zhi wu li	178
+酸血癥	suan xue zheng	178
+太溪穴附近疼痛	tai xi xue fu jin teng tong	178
+痰很多	tan hen duo	178
+痰水	tan shui	178
+糖尿病	tang niao bing	178
+體力不好	ti li bu hao	178
+體力差	ti li cha	178
+體力還好	ti li hai hao	178
+體力好	ti li hao	178
+體力好轉	ti li hao zhuan	178
+體力很好	ti li hen hao	178
+體力略差	ti li lve cha	178
+體重下降	ti zhong xia jiang	178
+聽到水聲欲小便	ting dao shui sheng yu xiao bian	178
+停經	ting jing	178
+痛風	tong feng	178
+瞳孔大對光無反應	tong kong da dui guang wu fan ying	178
+瞳孔無反應	tong kong wu fan ying	178
+頭頂肉瘤	tou ding rou liu	178
+頭髮掉很多	tou fa diao hen duo	178
+頭昏	tou hun	178
+頭昏項強	tou hun xiang qiang	178
+頭痛	tou tong	178
+頭暈	tou yun	178
+頭脹	tou zhang	178
+吐出白黏稠痰	tu chu bai nian chou tan	178
+吐氣困難	tu qi kun nan	178
+禿頭長黑髮	tu tou zhang hei fa	178
+腿冷	tui leng	178
+腿痠	tui suan	178
+腿有力些雙臂無力	tui you li xie shuang bi wu li	178
+吞嚥困難	tun yan kun nan	178
+外痔	wai zhi	178
+往來寒熱	wang lai han re	178
+胃部不適	wei bu bu shi	178
+畏光	wei guang	178
+胃口大	wei kou da	178
+胃口過好	wei kou guo hao	178
+胃口好	wei kou hao	178
+胃口好喫太多	wei kou hao chi tai duo	178
+胃口好轉	wei kou hao zhuan	178
+胃口減少	wei kou jian shao	178
+胃口仍好	wei kou reng hao	178
+胃口正常會飢餓	wei kou zheng chang hui ji e	178
+尾閭痛	wei lv tong	178
+胃熱	wei re	178
+胃尚好	wei shang hao	178
+胃酸	wei suan	178
+胃酸反逆	wei suan fan ni	178
+胃痛	wei tong	178
+胃痛喜按	wei tong xi an	178
+胃脘不舒服	wei wan bu shu fu	178
+胃脹	wei zhang	178
+胃脹氣	wei zhang qi	178
+胃中有嘔心感	wei zhong you ou xin gan	178
+臥牀即癢	wo chuang ji yang	178
+無晨舉	wu chen ju	178
+舞蹈症	wu dao zheng	178
+無法說話	wu fa shuo hua	178
+無汗	wu han	178
+無汗出	wu han chu	178
+午後潮熱	wu hou chao re	178
+午後潮熱退	wu hou chao re tui	178
+無口渴	wu kou ke	178
+無口渴逼自己喝水	wu kou ke bi zi ji he shui	178
+無力感	wu li gan	178
+無排氣	wu pai qi	178
+無身熱	wu shen re	178
+無心跳加劇	wu xin tiao jia ju	178
+吸入困難	xi ru kun nan	178
+膝痛	xi tong	178
+膝下麻痛	xi xia ma tong	178
+下半身熱	xia ban shen re	178
+下背緊	xia bei jin	178
+下利	xia li	178
+下利多	xia li duo	178
+下利清谷	xia li qing gu	178
+下午熱退許多	xia wu re tui xu duo	178
+下午以後身熱加重	xia wu yi hou shen re jia zhong	178
+想吐	xiang tu	178
+小便不利	xiao bian bu li	178
+小便淡白	xiao bian dan bai	178
+小便淡白清	xiao bian dan bai qing	178
+小便淡黃	xiao bian dan huang	178
+小便淡黃時淡白	xiao bian dan huang shi dan bai	178
+小便黃混濁	xiao bian huang hun zhuo	178
+小便困難	xiao bian kun nan	178
+小便量少	xiao bian liang shao	178
+小便量增多	xiao bian liang zeng duo	178
+小便泡多	xiao bian pao duo	178
+小便泡沫	xiao bian pao mo	178
+小便清	xiao bian qing	178
+小便仍頻數	xiao bian reng pin shuo	178
+小便深黃	xiao bian shen huang	178
+小便時深時淡	xiao bian shi shen shi dan	178
+小便中黃	xiao bian zhong huang	178
+小便中黃深黃	xiao bian zhong huang shen huang	178
+小腿水腫	xiao tui shui zhong	178
+小腿癢	xiao tui yang	178
+小腿周圍覺冰	xiao tui zhou wei jue bing	178
+歇斯底里	xie si di li	178
+脅痛	xie tong	178
+心瓣膜閉鎖不全	xin ban mo bi suo bu quan	178
+心導管術後	xin dao guan shu hou	178
+心慌	xin huang	178
+心悸	xin ji	178
+心肌功能受損	xin ji gong neng shou sun	178
+心悸胸滿	xin ji xiong man	178
+心口如有重物壓	xin kou ru you zhong wu ya	178
+心區偏大	xin qu pian da	178
+心跳過速	xin tiao guo su	178
+胸部變大	xiong bu bian da	178
+胸骨痛	xiong gu tong	178
+胸悶	xiong men	178
+胸腔積水	xiong qiang ji shui	178
+胸痛	xiong tong	178
+胸痛徹背	xiong tong che bei	178
+胸脹痛	xiong zhang tong	178
+眩暈嘔吐	xuan yun ou tu	178
+血尿	xue niao	178
+血小板減少紫瘢	xue xiao ban jian shao zi ban	178
+血中酸過多	xue zhong suan guo duo	178
+牙痕重	ya hen zhong	178
+壓力大	ya li da	178
+牙齦萎縮	ya yin wei suo	178
+眼白區痰多	yan bai qu tan duo	178
+眼袋紅腫	yan dai hong zhong	178
+眼乾口乾	yan gan kou gan	178
+眼球紅	yan qiu hong	178
+咽痛	yan tong	178
+咽啞	yan ya	178
+眼診肝區黃點	yan zhen gan qu huang dian	178
+眼診肝區圈紋	yan zhen gan qu quan wen	178
+眼診肝區少量褐點	yan zhen gan qu shao liang he dian	178
+眼診腎區反應不好	yan zhen shen qu fan ying bu hao	178
+眼診腎區反應差	yan zhen shen qu fan ying cha	178
+眼診心包區有黃塊	yan zhen xin bao qu you huang kuai	178
+咽中如有炙臠	yan zhong ru you zhi luan	178
+眼周圍青黃色	yan zhou wei qing huang se	178
+陽反應不強	yang fan ying bu qiang	178
+羊屎狀便	yang shi zhuang bian	178
+腰背潮熱	yao bei chao re	178
+腰痠	yao suan	178
+腰痛	yao tong	178
+搖頭不止	yao tou bu zhi	178
+夜間頻尿	ye jian pin niao	178
+夜間時冷時熱	ye jian shi leng shi re	178
+夜間癢甚	ye jian yang shen	178
+夜間燥熱	ye jian zao re	178
+夜尿	ye niao	178
+夜睡時身冷	ye shui shi shen leng	178
+腋下腫大	ye xia zhong da	178
+腋下腫塊熱燙	ye xia zhong kuai re tang	178
+易出汗	yi chu han	178
+易打噴嚏	yi da pen ti	178
+一點焦慮	yi dian jiao lv	178
+易落髮	yi luo fa	178
+遺屎失禁	yi shi shi jin	178
+右側膽石點反應	you ce dan shi dian fan ying	178
+右側喉痛	you ce hou tong	178
+右側卵巢刺痛	you ce luan chao ci tong	178
+右側腎石點反應	you ce shen shi dian fan ying	178
+右側頭痛	you ce tou tong	178
+右耳鳴如鼓聲	you er ming ru gu sheng	178
+右耳聽力衰減	you er ting li shuai jian	178
+右膏肓痛	you gao huang tong	178
+有汗	you han	178
+有汗惡風	you han e feng	178
+右肩不舉	you jian bu ju	178
+右肩痛	you jian tong	178
+右肋偶痛	you le ou tong	178
+右肋下痛	you le xia tong	178
+右臉刺痛	you lian ci tong	178
+右臉無汗	you lian wu han	178
+右脈寸上寸	you mai cun shang cun	178
+右脈大於左脈	you mai da yu zuo mai	178
+右乳頭下陷	you ru tou xia xian	178
+右乳癢	you ru yang	178
+右上脣浮腫	you shang chun fu zhong	178
+有身熱但無汗	you shen re dan wu han	178
+有時身熱	you shi shen re	178
+右手無名指硬節	you shou wu ming zhi ying jie	178
+右太陽穴痛	you tai yang xue tong	178
+右腿無力	you tui wu li	178
+右膝傷口	you xi shang kou	178
+右膝痛	you xi tong	178
+右下腹痛	you xia fu tong	178
+右胸刺痛	you xiong ci tong	178
+右眼靜脈問題	you yan jing mai wen ti	178
+右腰腎區痛	you yao shen qu tong	178
+憂鬱	you yu	178
+憂鬱症	you yu zheng	178
+遊走性疼痛	you zou xing teng tong	178
+月經不規則	yue jing bu gui ze	178
+月經不止	yue jing bu zhi	178
+月經量多	yue jing liang duo	178
+月經量少	yue jing liang shao	178
+月經前頭痛	yue jing qian tou tong	178
+月經提前	yue jing ti qian	178
+月經血塊	yue jing xue kuai	178
+月經一天色黑	yue jing yi tian se hei	178
+運動後汗多	yun dong hou han duo	178
+運動後想吐	yun dong hou xiang tu	178
+運動時會流汗	yun dong shi hui liu han	178
+暈眩	yun xuan	178
+早上起牀發汗身熱	zao shang qi chuang fa han shen re	178
+脹氣	zhang qi	178
+脂肪瘤	zhi fang liu	178
+肢體抖動	zhi ti dou dong	178
+肢體痙攣	zhi ti jing luan	178
+中焦寒	zhong jiao han	178
+中焦寒水	zhong jiao han shui	178
+中午以後身冷	zhong wu yi hou shen leng	178
+中午以後身熱	zhong wu yi hou shen re	178
+中午以後身有熱	zhong wu yi hou shen you re	178
+紫瘢	zi ban	178
+自殘	zi can	178
+子宮肌瘤	zi gong ji liu	178
+自喉開始咳	zi hou kai shi ke	178
+自覺手足冰冷	zi jue shou zu bing leng	178
+自殺傾向	zi sha qing xiang	178
+走路氣短	zou lu qi duan	178
+足跟痛	zu gen tong	178
+足麻	zu ma	178
+足仍冷	zu reng leng	178
+足仍痛	zu reng tong	178
+足太陽膀胱經腰痛	zu tai yang pang guang jing yao tong	178
+足外翻	zu wai fan	178
+足溫已溫許多	zu wen yi wen xu duo	178
+足趾冰冷	zu zhi bing leng	178
+左半身冷	zuo ban shen leng	178
+左側麻痹	zuo ce ma bi	178
+左耳發炎	zuo er fa yan	178
+左後頭痛	zuo hou tou tong	178
+左肩麻痛	zuo jian ma tong	178
+左脛內側痛	zuo jing nei ce tong	178
+左肋偶爾痛	zuo le ou er tong	178
+左肋痛去	zuo le tong qu	178
+左肋突出	zuo le tu chu	178
+左肋下時痛	zuo le xia shi tong	178
+左肋下痛	zuo le xia tong	178
+左肋又痛	zuo le you tong	178
+左臉發青春痘	zuo lian fa qing chun dou	178
+左脈小右脈大	zuo mai xiao you mai da	178
+左乳癌	zuo ru ai	178
+左乳潰爛	zuo ru kui lan	178
+左乳下方痛	zuo ru xia fang tong	178
+左乳硬塊	zuo ru ying kuai	178
+左少腹硬塊	zuo shao fu ying kuai	178
+左手臂外側麻	zuo shou bi wai ce ma	178
+左手外關痛	zuo shou wai guan tong	178
+左膝痠痛	zuo xi suan tong	178
+左膝痛	zuo xi tong	178
+左小腿肚抽筋	zuo xiao tui du chou jin	178
+左脅下痛	zuo xie xia tong	178
+左眼過幹	zuo yan guo gan	178
+左眼失明	zuo yan shi ming	178
+左腋淋巴結腫	zuo ye lin ba jie zhong	178
+左腋下淋巴結腫	zuo ye xia lin ba jie zhong	178
+左足踝痛	zuo zu huai tong	178
+左足冷	zuo zu leng	178
+左足丘墟麻	zuo zu qiu xu ma	178
+左足無力	zuo zu wu li	178
+左足湧泉痛	zuo zu yong quan tong	178
+左足掌內側痛	zuo zu zhang nei ce tong	178
+左足趾甲黑	zuo zu zhi jia hei	178
+懷山藥	huai shan yao	137
+黃花地丁	huang hua di ding	137
+良姜	liang jiang	137
+婆婆丁	po po ding	137
+薯蕷	shu yu	137
+莎草根	suo cao gen	137
+香附子	xiang fu zi	137
