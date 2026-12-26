@@ -229,6 +229,7 @@ POETRY_PHRASE_OVERRIDES: dict[str, list[str]] = {
     "江淹": ["jiang", "yan"],
     "鮑照": ["bao", "zhao"], "鲍照": ["bao", "zhao"],
     "謝莊": ["xie", "zhuang"], "谢庄": ["xie", "zhuang"],
+    "薩都剌": ["sa", "du", "la"], "萨都剌": ["sa", "du", "la"],
     # === 通用诗文高频多音词 ===
     "單于": ["chan", "yu"], "单于": ["chan", "yu"],
     "天姥": ["tian", "mu"],
@@ -294,26 +295,42 @@ DUAL_READINGS: dict[str, list[str]] = {
 TOP_AUTHORS = {
     # 先秦汉魏六朝诗人/辞赋家
     "屈原", "宋玉", "荀况", "贾谊", "枚乘", "司马相如", "东方朔", "扬雄", "班固", "张衡",
-    "蔡邕", "王粲", "曹操", "曹丕", "曹植", "阮籍", "嵇康", "左思", "陆机", "潘岳",
-    "陶渊明", "谢灵运", "鲍照", "谢朓", "谢庄", "江淹", "沈约", "庾信", "萧统", "刘勰",
+    "蔡邕", "蔡琰", "王粲", "曹操", "曹丕", "曹植", "阮籍", "嵇康", "左思", "陆机", "潘岳",
+    "陶渊明", "陶潜", "谢灵运", "鲍照", "谢朓", "谢庄", "江淹", "沈约", "庾信", "萧统", "刘勰",
     "诸葛亮", "王羲之", "郦道元", "范晔", "司马迁", "左丘明",
-    # 唐代诗人/文赋家
+    # 唐五代诗人/词人/文赋家
     "王勃", "杨炯", "卢照邻", "骆宾王", "陈子昂", "张若虚", "贺知章", "张九龄", "王之涣",
     "孟浩然", "王昌龄", "王维", "李白", "高适", "岑参", "杜甫", "张继", "韦应物", "孟郊",
     "韩愈", "刘禹锡", "白居易", "柳宗元", "元稹", "贾岛", "李贺", "杜牧", "李商隐", "温庭筠",
     "韦庄", "罗隐", "皮日休", "陆龟蒙", "张籍", "王建", "常建", "刘长卿", "卢纶", "李益",
-    "李煜", "冯延巳",
+    "李煜", "冯延巳", "张志和", "皇甫松", "牛峤", "牛希济", "李璟", "鹿虔扆", "欧阳炯",
     # 宋代诗人/词人/文赋家
     "范仲淹", "晏殊", "欧阳修", "柳永", "梅尧臣", "曾巩", "王安石", "苏洵", "苏轼", "苏辙",
     "晏几道", "黄庭坚", "秦观", "周邦彦", "贺铸", "张先", "程颢", "李清照", "岳飞", "陈与义",
     "陆游", "范成大", "杨万里", "朱熹", "辛弃疾", "陈亮", "姜夔", "刘克庄", "吴文英", "文天祥",
     "林逋", "叶绍翁", "林升", "戴复古", "张炎", "王沂孙",
-    # 元明清曲家/诗人/词人
-    "元好问", "关汉卿", "马致远", "白朴", "郑光祖", "王实甫", "张养浩", "乔吉", "张可久",
+    # 金元明清诗/词/曲名家
+    "元好问", "吴激", "蔡松年", "耶律楚材", "刘因", "赵孟頫", "虞集", "萨都剌", "张翥", "杨维桢",
+    "关汉卿", "马致远", "白朴", "郑光祖", "王实甫", "张养浩", "乔吉", "张可久",
     "睢景臣", "贯云石", "卢挚", "徐再思", "张鸣善", "姚燧", "王和卿", "薛昂夫", "周德清",
-    "鲜于必仁", "钟嗣成", "高明", "王冕", "于谦", "唐寅", "杨慎", "汤显祖", "冯梦龙",
-    "归有光", "宋濂", "刘基", "纳兰性德", "吴伟业", "顾炎武", "王士祯", "洪昇", "孔尚任",
-    "袁枚", "赵翼", "黄景仁", "龚自珍", "王国维",
+    "鲜于必仁", "钟嗣成", "高明", "王冕", "高启", "刘基", "宋濂", "于谦", "唐寅", "杨慎",
+    "李梦阳", "何景明", "徐渭", "王世贞", "袁宏道", "汤显祖", "冯梦龙", "归有光", "陈子龙", "夏完淳",
+    "纳兰性德", "钱谦益", "吴伟业", "顾炎武", "王士祯", "朱彝尊", "赵执信", "查慎行", "厉鹗",
+    "洪昇", "孔尚任", "郑燮", "袁枚", "赵翼", "黄景仁", "张问陶", "龚自珍", "魏源", "林则徐",
+    "黄遵宪", "谭嗣同", "秋瑾", "王国维",
+}
+
+JINYUAN_CI_AUTHORS = {
+    "元好问", "吴激", "蔡松年", "耶律楚材", "刘因", "赵孟頫", "虞集", "萨都剌",
+    "张翥", "白朴", "王恽", "段克己", "段成己", "仇远", "张弘范", "卢挚", "姚燧",
+}
+
+ICONIC_FU_WORKS = {
+    "子虚赋", "上林赋", "长门赋", "大人赋", "吊屈原赋", "鵩鸟赋", "两都赋", "西都赋", "东都赋",
+    "二京赋", "西京赋", "东京赋", "南都赋", "归田赋", "思玄赋", "洛神赋", "登楼赋", "三都赋",
+    "蜀都赋", "吴都赋", "魏都赋", "闲情赋", "秋兴赋", "芜城赋", "别赋", "恨赋", "月赋",
+    "甘泉赋", "羽猎赋", "长杨赋", "幽通赋", "高唐赋", "神女赋", "风赋", "登徒子好色赋",
+    "大鹏赋", "明堂赋", "阿房宫赋", "春江花月夜", "滕王阁序", "哀江南赋", "小园赋", "文赋",
 }
 
 FAMOUS_SANQU_AUTHORS = {
@@ -758,9 +775,129 @@ def extract_all_literature(cp_root: Path, lit_root: Path, conv: SmartPinyinConve
                 record_verses("fu", [s], 30.0)
 
     # =========================================================================
+    # PART 3.5: Fill All Dynasty Gaps (先秦汉魏晋南北朝 + 唐五代词 + 金元词 + 元明清诗 + 汉唐辞赋)
+    # =========================================================================
+    print("4.5/5 Filling dynasty gaps (先秦汉魏晋南北朝诗, 全唐五代词, 全金元词, 元/明/清诗别裁, 汉唐名赋)...", flush=True)
+
+    # 3.5a. 先秦汉魏晋南北朝诗 (curated major pre-Tang poets + titles)
+    if (lit_root / "xianqin_han_wei_jin_shi.txt").exists():
+        cur_author_ok = False
+        for line in read_text_auto(lit_root / "xianqin_han_wei_jin_shi.txt").splitlines():
+            s = normalize_text(line)
+            if not s:
+                continue
+            # Strip 〖...〗 commentary blocks
+            s_clean = re.sub(r"〖[^〗]*〗", "", s).strip()
+            if not s_clean:
+                continue
+            if len(s_clean) <= 5 and fast_author_simp(s_clean) in TOP_AUTHORS:
+                cur_author_ok = True
+                continue
+            m = re.match(r"^【([^】]+)】", s_clean)
+            if m:
+                t = clean_title(m.group(1))
+                if is_clean_cjk(t, 2, 8):
+                    record_title("shi", t, 24.0)
+                continue
+            if cur_author_ok and ("，" in s_clean or "。" in s_clean):
+                if any(k in s_clean for k in ("《", "曰：", "按：", "一作", "诗纪", "御览")):
+                    s_clean = re.sub(r"[（(][^）)]*[）)]", "", s_clean)
+                if not any(k in s_clean for k in ("曰：", "按：", "云：")):
+                    record_verses("shi", [s_clean], 24.0)
+
+    # 3.5b. 全唐五代词 (complete 607 KB Tang & Five Dynasties Ci)
+    if (lit_root / "quantang_wudai_ci.txt").exists():
+        for line in read_text_auto(lit_root / "quantang_wudai_ci.txt").splitlines():
+            s = normalize_text(line)
+            if not s:
+                continue
+            m = re.match(r"^【([^】]+)】$", s)
+            if m:
+                cp_t = clean_title(m.group(1))
+                if cp_t and cp_t != "又" and is_clean_cjk(cp_t, 2, 7):
+                    cipai_cnt[cp_t] += 3
+                continue
+            if ("，" in s or "。" in s) and len(s) <= 200:
+                if not any(k in s for k in ("按：", "案：", "云：", "词话", "尊前集", "花间集")):
+                    record_verses("ci", [s], 22.0)
+
+    # 3.5c. 全金元词 (cipai + major Jin/Yuan Ci masters)
+    if (lit_root / "quanjinyuan_ci.txt").exists():
+        cur_jy_ok = False
+        for line in read_text_auto(lit_root / "quanjinyuan_ci.txt").splitlines():
+            s = normalize_text(line)
+            if not s:
+                continue
+            if len(s) <= 5 and fast_author_simp(s) in JINYUAN_CI_AUTHORS:
+                cur_jy_ok = True
+                continue
+            if s.startswith("○"):
+                cp_t = clean_title(s[1:])
+                if is_clean_cjk(cp_t, 2, 7):
+                    cipai_cnt[cp_t] += 2
+                continue
+            if cur_jy_ok and ("，" in s or "。" in s) and len(s) <= 220:
+                if any(k in s for k in ("案", "按：", "不知始自", "题下注", "仕元至", "字", "进士")):
+                    continue
+                record_verses("ci", [s], 22.0)
+
+    # 3.5d. 元诗别裁集 + 明诗别裁集 + 清诗别裁集 (authoritative Yuan/Ming/Qing curated anthologies!)
+    for fname, marker in [
+        ("yuanshi_biecai.txt", "【"),
+        ("mingshi_biecai.txt", "【"),
+        ("qingshi_biecai.txt", "○"),
+    ]:
+        p = lit_root / fname
+        if not p.exists():
+            continue
+        for line in read_text_auto(p).splitlines():
+            s = normalize_text(line)
+            if not s or s.startswith(("卷", "序", "目录", "沈德潜", "张景星")):
+                continue
+            if marker == "【":
+                m = re.match(r"^【([^】]+)】$", s)
+                if m:
+                    record_title("shi", m.group(1), 24.0)
+                    continue
+            else:
+                if s.startswith("○"):
+                    rest = s[1:].strip()
+                    if not any(punc in rest for punc in "，。？！") and len(rest) <= 12:
+                        record_title("shi", rest, 24.0)
+                    continue
+            if ("，" in s or "。" in s) and len(s) <= 260:
+                if any(k in s for k in ("讳", "座主", "此种诗", "非阿好", "高阳人", "进士", "按：", "诗话")):
+                    continue
+                record_verses("shi", [s], 22.0)
+
+    # 3.5e. 全上古三代秦汉三国六朝文 & 全唐文 — iconic Fu works & all Fu titles
+    for fname, tmark in [("quanshanggu_wen.txt", "◇"), ("quantangwen.txt", "○")]:
+        p = lit_root / fname
+        if not p.exists():
+            continue
+        cur_is_iconic_fu = False
+        for line in read_text_auto(p).splitlines():
+            s = normalize_text(line)
+            if not s:
+                continue
+            if s.startswith("◎"):
+                cur_is_iconic_fu = False
+                continue
+            if s.startswith(tmark):
+                ttl = clean_title(s[1:])
+                cur_is_iconic_fu = ttl in ICONIC_FU_WORKS
+                if ttl.endswith("赋") and is_clean_cjk(ttl, 2, 10):
+                    record_title("fu", ttl, 36.0 if cur_is_iconic_fu else 22.0)
+                continue
+            if cur_is_iconic_fu and ("，" in s or "。" in s):
+                if any(k in s for k in ("案《", "当作", "艺文类聚", "文选", "初学记", "御览")):
+                    continue
+                record_verses("fu", [s], 32.0)
+
+    # =========================================================================
     # PART 4: Iconic canonical titles & famous verses across all 4 genres
     # =========================================================================
-    print("5/5 Adding curated canonical highlights across 诗·词·曲·赋...")
+    print("5/5 Adding curated canonical highlights across 诗·词·曲·赋...", flush=True)
     iconic_titles_by_genre = {
         "shi": [
             "静夜思", "春晓", "登鹳雀楼", "将进酒", "蜀道难", "行路难", "琵琶行", "长恨歌",
@@ -768,11 +905,14 @@ def extract_all_literature(cp_root: Path, lit_root: Path, conv: SmartPinyinConve
             "燕歌行", "兵车行", "丽人行", "木兰诗", "木兰辞", "孔雀东南飞", "陌上桑", "敕勒歌",
             "题西林壁", "饮湖上初晴后雨", "惠崇春江晚景", "泊船瓜洲", "游山西村", "示儿",
             "晓出净慈寺送林子方", "观书有感", "回乡偶书", "春江花月夜", "锦瑟", "无题",
+            "归园田居", "饮酒", "桃花源诗", "咏怀诗", "拟行路难", "过零丁洋", "正气歌",
+            "石灰吟", "墨梅", "圆圆曲", "己亥杂诗",
         ],
         "ci": [
             "水调歌头", "念奴娇", "满江红", "沁园春", "声声慢", "永遇乐", "青玉案", "破阵子",
             "雨霖铃", "江城子", "定风波", "临江仙", "鹊桥仙", "钗头凤", "扬州慢", "渔家傲",
             "苏幕遮", "蝶恋花", "如梦令", "虞美人", "浪淘沙", "浣溪沙", "清平乐", "菩萨蛮",
+            "雁丘词",
         ],
         "qu": [
             "天净沙秋思", "山坡羊潼关怀古", "潼关怀古", "高祖还乡", "窦娥冤", "西厢记",
@@ -804,12 +944,16 @@ def extract_all_literature(cp_root: Path, lit_root: Path, conv: SmartPinyinConve
             "只缘身在此山中", "山重水复疑无路", "柳暗花明又一村", "问渠那得清如许", "为有源头活水来",
             "接天莲叶无穷碧", "映日荷花别样红", "一骑红尘妃子笑", "无人知是荔枝来", "少小离家老大回",
             "乡音无改鬓毛衰", "远上寒山石径斜", "白云生处有人家", "停车坐爱枫林晚", "霜叶红于二月花",
+            "粉骨碎身浑不怕", "要留清白在人间", "不要人夸好颜色", "只留清气满乾坤",
+            "落红不是无情物", "化作春泥更护花", "我劝天公重抖擞", "不拘一格降人才",
+            "江山代有才人出", "各领风骚数百年",
         ],
         "ci": [
             "明月几时有", "把酒问青天", "但愿人长久", "千里共婵娟", "大江东去", "人生若只如初见",
             "众里寻他千百度", "蓦然回首", "那人却在", "灯火阑珊处", "莫等闲", "白了少年头",
             "两情若是久长时", "又岂在朝朝暮暮", "衣带渐宽终不悔", "为伊消得人憔悴",
             "寻寻觅觅", "冷冷清清", "凄凄惨惨戚戚", "十年生死两茫茫", "不思量", "自难忘",
+            "问世间情是何物", "直教生死相许",
         ],
         "qu": [
             "枯藤老树昏鸦", "小桥流水人家", "古道西风瘦马", "夕阳西下", "断肠人在天涯",

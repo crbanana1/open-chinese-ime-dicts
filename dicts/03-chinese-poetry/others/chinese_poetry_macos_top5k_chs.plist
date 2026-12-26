@@ -4,6 +4,12 @@
 <array>
 	<dict>
 		<key>phrase</key>
+		<string>八声甘州</string>
+		<key>shortcut</key>
+		<string>bashengganzhou</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>卜算子</string>
 		<key>shortcut</key>
 		<string>busuanzi</string>
@@ -46,6 +52,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>洞仙歌</string>
+		<key>shortcut</key>
+		<string>dongxiange</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>斗鹌鹑</string>
 		<key>shortcut</key>
 		<string>douanchun</string>
@@ -67,6 +79,12 @@
 		<string>风入松</string>
 		<key>shortcut</key>
 		<string>fengrusong</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>感皇恩</string>
+		<key>shortcut</key>
+		<string>ganhuangen</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -130,6 +148,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>江城子</string>
+		<key>shortcut</key>
+		<string>jiangchengzi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>金盏儿</string>
 		<key>shortcut</key>
 		<string>jinzhaner</string>
@@ -154,6 +178,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>柳梢青</string>
+		<key>shortcut</key>
+		<string>liushaoqing</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>满江红</string>
 		<key>shortcut</key>
 		<string>manjianghong</string>
@@ -163,6 +193,30 @@
 		<string>满庭芳</string>
 		<key>shortcut</key>
 		<string>mantingfang</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>蓦山溪</string>
+		<key>shortcut</key>
+		<string>moshanxi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>摸鱼儿</string>
+		<key>shortcut</key>
+		<string>moyuer</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>木兰花慢</string>
+		<key>shortcut</key>
+		<string>mulanhuaman</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>南歌子</string>
+		<key>shortcut</key>
+		<string>nangezi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -214,6 +268,36 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>青玉案</string>
+		<key>shortcut</key>
+		<string>qingyuan</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>鹊桥仙</string>
+		<key>shortcut</key>
+		<string>queqiaoxian</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>如梦令</string>
+		<key>shortcut</key>
+		<string>rumengling</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>阮郎归</string>
+		<key>shortcut</key>
+		<string>ruanlanggui</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>瑞鹤仙</string>
+		<key>shortcut</key>
+		<string>ruihexian</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>商调</string>
 		<key>shortcut</key>
 		<string>shangdiao</string>
@@ -262,9 +346,21 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>诉衷情</string>
+		<key>shortcut</key>
+		<string>suzhongqing</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>踏莎行</string>
 		<key>shortcut</key>
 		<string>tasuoxing</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>太常引</string>
+		<key>shortcut</key>
+		<string>taichangyin</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -289,6 +385,12 @@
 		<string>西江月</string>
 		<key>shortcut</key>
 		<string>xijiangyue</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>喜迁莺</string>
+		<key>shortcut</key>
+		<string>xiqianying</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -394,9 +496,9 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>瑞鹤仙</string>
+		<string>苏幕遮</string>
 		<key>shortcut</key>
-		<string>ruihexian</string>
+		<string>sumuzhe</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -418,9 +520,15 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>南歌子</string>
+		<string>行香子</string>
 		<key>shortcut</key>
-		<string>nangezi</string>
+		<string>xingxiangzi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>迎仙客</string>
+		<key>shortcut</key>
+		<string>yingxianke</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -451,6 +559,18 @@
 		<string>鲍照</string>
 		<key>shortcut</key>
 		<string>baozhao</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>蔡松年</string>
+		<key>shortcut</key>
+		<string>caisongnian</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>蔡琰</string>
+		<key>shortcut</key>
+		<string>caiyan</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -490,6 +610,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>查慎行</string>
+		<key>shortcut</key>
+		<string>chashenxing</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>常建</string>
 		<key>shortcut</key>
 		<string>changjian</string>
@@ -511,6 +637,12 @@
 		<string>陈子昂</string>
 		<key>shortcut</key>
 		<string>chenziang</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>陈子龙</string>
+		<key>shortcut</key>
+		<string>chenzilong</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -580,6 +712,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>高启</string>
+		<key>shortcut</key>
+		<string>gaoqi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>高适</string>
 		<key>shortcut</key>
 		<string>gaoshi</string>
@@ -622,6 +760,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>何景明</string>
+		<key>shortcut</key>
+		<string>hejingming</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>贺知章</string>
 		<key>shortcut</key>
 		<string>hezhizhang</string>
@@ -640,6 +784,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>皇甫松</string>
+		<key>shortcut</key>
+		<string>huangfusong</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>黄景仁</string>
 		<key>shortcut</key>
 		<string>huangjingren</string>
@@ -649,6 +799,12 @@
 		<string>黄庭坚</string>
 		<key>shortcut</key>
 		<string>huangtingjian</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>黄遵宪</string>
+		<key>shortcut</key>
+		<string>huangzunxian</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -700,9 +856,27 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>厉鹗</string>
+		<key>shortcut</key>
+		<string>lie</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>李贺</string>
 		<key>shortcut</key>
 		<string>lihe</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>李璟</string>
+		<key>shortcut</key>
+		<string>lijing</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>李梦阳</string>
+		<key>shortcut</key>
+		<string>limengyang</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -742,6 +916,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>林则徐</string>
+		<key>shortcut</key>
+		<string>linzexu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>刘基</string>
 		<key>shortcut</key>
 		<string>liuji</string>
@@ -757,6 +937,12 @@
 		<string>刘勰</string>
 		<key>shortcut</key>
 		<string>liuxie</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>刘因</string>
+		<key>shortcut</key>
+		<string>liuyin</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -799,6 +985,12 @@
 		<string>卢纶</string>
 		<key>shortcut</key>
 		<string>lulun</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>鹿虔扆</string>
+		<key>shortcut</key>
+		<string>luqianyi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -868,6 +1060,24 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>牛峤</string>
+		<key>shortcut</key>
+		<string>niujiao</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>牛希济</string>
+		<key>shortcut</key>
+		<string>niuxiji</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>欧阳炯</string>
+		<key>shortcut</key>
+		<string>ouyangjiong</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>欧阳修</string>
 		<key>shortcut</key>
 		<string>ouyangxiu</string>
@@ -886,6 +1096,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>钱谦益</string>
+		<key>shortcut</key>
+		<string>qianqianyi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>乔吉</string>
 		<key>shortcut</key>
 		<string>qiaoji</string>
@@ -898,6 +1114,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>秋瑾</string>
+		<key>shortcut</key>
+		<string>qiujin</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>屈原</string>
 		<key>shortcut</key>
 		<string>quyuan</string>
@@ -907,6 +1129,12 @@
 		<string>阮籍</string>
 		<key>shortcut</key>
 		<string>ruanji</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>萨都剌</string>
+		<key>shortcut</key>
+		<string>sadula</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -964,6 +1192,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>谭嗣同</string>
+		<key>shortcut</key>
+		<string>tansitong</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>汤显祖</string>
 		<key>shortcut</key>
 		<string>tangxianzu</string>
@@ -973,6 +1207,12 @@
 		<string>唐寅</string>
 		<key>shortcut</key>
 		<string>tangyin</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>陶潜</string>
+		<key>shortcut</key>
+		<string>taoqian</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1036,7 +1276,7 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>王士祯</string>
+		<string>王世贞</string>
 		<key>shortcut</key>
 		<string>wangshizhen</string>
 	</dict>
@@ -1072,6 +1312,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>魏源</string>
+		<key>shortcut</key>
+		<string>weiyuan</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>韦庄</string>
 		<key>shortcut</key>
 		<string>weizhuang</string>
@@ -1090,6 +1336,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>吴激</string>
+		<key>shortcut</key>
+		<string>wuji</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>吴伟业</string>
 		<key>shortcut</key>
 		<string>wuweiye</string>
@@ -1099,6 +1351,12 @@
 		<string>吴文英</string>
 		<key>shortcut</key>
 		<string>wuwenying</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>夏完淳</string>
+		<key>shortcut</key>
+		<string>xiawanchun</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1135,6 +1393,12 @@
 		<string>辛弃疾</string>
 		<key>shortcut</key>
 		<string>xinqiji</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>徐渭</string>
+		<key>shortcut</key>
+		<string>xuwei</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1186,6 +1450,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>杨维桢</string>
+		<key>shortcut</key>
+		<string>yangweizhen</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>扬雄</string>
 		<key>shortcut</key>
 		<string>yangxiong</string>
@@ -1198,9 +1468,21 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>耶律楚材</string>
+		<key>shortcut</key>
+		<string>yelvchucai</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>叶绍翁</string>
 		<key>shortcut</key>
 		<string>yeshaoweng</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>虞集</string>
+		<key>shortcut</key>
+		<string>yuji</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1219,6 +1501,12 @@
 		<string>元好问</string>
 		<key>shortcut</key>
 		<string>yuanhaowen</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>袁宏道</string>
+		<key>shortcut</key>
+		<string>yuanhongdao</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1276,6 +1564,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>张问陶</string>
+		<key>shortcut</key>
+		<string>zhangwentao</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>张先</string>
 		<key>shortcut</key>
 		<string>zhangxian</string>
@@ -1294,15 +1588,45 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>张志和</string>
+		<key>shortcut</key>
+		<string>zhangzhihe</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>张翥</string>
+		<key>shortcut</key>
+		<string>zhangzhu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>赵孟頫</string>
+		<key>shortcut</key>
+		<string>zhaomengfu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>赵翼</string>
 		<key>shortcut</key>
 		<string>zhaoyi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>赵执信</string>
+		<key>shortcut</key>
+		<string>zhaozhixin</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>郑光祖</string>
 		<key>shortcut</key>
 		<string>zhengguangzu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>郑燮</string>
+		<key>shortcut</key>
+		<string>zhengxie</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1336,6 +1660,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>朱彝尊</string>
+		<key>shortcut</key>
+		<string>zhuyizun</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>左丘明</string>
 		<key>shortcut</key>
 		<string>zuoqiuming</string>
@@ -1345,12 +1675,6 @@
 		<string>左思</string>
 		<key>shortcut</key>
 		<string>zuosi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>青玉案</string>
-		<key>shortcut</key>
-		<string>qingyuan</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1366,21 +1690,9 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>迎仙客</string>
+		<string>齐天乐</string>
 		<key>shortcut</key>
-		<string>yingxianke</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>感皇恩</string>
-		<key>shortcut</key>
-		<string>ganhuangen</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>洞仙歌</string>
-		<key>shortcut</key>
-		<string>dongxiange</string>
+		<string>qitianle</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1654,6 +1966,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>归园田居</string>
+		<key>shortcut</key>
+		<string>guiyuantianju</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>过零丁洋</string>
+		<key>shortcut</key>
+		<string>guolingdingyang</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>过秦论</string>
 		<key>shortcut</key>
 		<string>guoqinlun</string>
@@ -1696,9 +2020,9 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>江城子</string>
+		<string>己亥杂诗</string>
 		<key>shortcut</key>
-		<string>jiangchengzi</string>
+		<string>jihaizashi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1792,6 +2116,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>墨梅</string>
+		<key>shortcut</key>
+		<string>momei</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>陌上桑</string>
 		<key>shortcut</key>
 		<string>moshangsang</string>
@@ -1819,6 +2149,12 @@
 		<string>南柯记</string>
 		<key>shortcut</key>
 		<string>nankeji</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>拟行路难</string>
+		<key>shortcut</key>
+		<string>nixinglunan</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1876,18 +2212,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>鹊桥仙</string>
-		<key>shortcut</key>
-		<string>queqiaoxian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>如梦令</string>
-		<key>shortcut</key>
-		<string>rumengling</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>三都赋</string>
 		<key>shortcut</key>
 		<string>sandufu</string>
@@ -1921,6 +2245,12 @@
 		<string>示儿</string>
 		<key>shortcut</key>
 		<string>shier</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>石灰吟</string>
+		<key>shortcut</key>
+		<string>shihuiyin</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -1960,12 +2290,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>苏幕遮</string>
-		<key>shortcut</key>
-		<string>sumuzhe</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>桃花扇</string>
 		<key>shortcut</key>
 		<string>taohuashan</string>
@@ -1975,6 +2299,12 @@
 		<string>桃花源记</string>
 		<key>shortcut</key>
 		<string>taohuayuanji</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>桃花源诗</string>
+		<key>shortcut</key>
+		<string>taohuayuanshi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2110,6 +2440,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>雁丘词</string>
+		<key>shortcut</key>
+		<string>yanqiuci</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>扬州慢</string>
 		<key>shortcut</key>
 		<string>yangzhouman</string>
@@ -2128,6 +2464,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>饮酒</string>
+		<key>shortcut</key>
+		<string>yinjiu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>咏怀诗</string>
+		<key>shortcut</key>
+		<string>yonghuaishi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>永遇乐</string>
 		<key>shortcut</key>
 		<string>yongyule</string>
@@ -2143,6 +2491,12 @@
 		<string>雨霖铃</string>
 		<key>shortcut</key>
 		<string>yulinling</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>圆圆曲</string>
+		<key>shortcut</key>
+		<string>yuanyuanqu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2170,6 +2524,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>正气歌</string>
+		<key>shortcut</key>
+		<string>zhengqige</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>紫钗记</string>
 		<key>shortcut</key>
 		<string>zichaiji</string>
@@ -2188,33 +2548,15 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>喜迁莺</string>
+		<string>鹊踏枝</string>
 		<key>shortcut</key>
-		<string>xiqianying</string>
+		<string>quetazhi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>蓦山溪</string>
+		<string>小重山</string>
 		<key>shortcut</key>
-		<string>moshanxi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>阮郎归</string>
-		<key>shortcut</key>
-		<string>ruanlanggui</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>柳梢青</string>
-		<key>shortcut</key>
-		<string>liushaoqing</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>八声甘州</string>
-		<key>shortcut</key>
-		<string>bashengganzhou</string>
+		<string>xiaozhongshan</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2224,15 +2566,9 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>鹊踏枝</string>
+		<string>心之忧矣</string>
 		<key>shortcut</key>
-		<string>quetazhi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>诉衷情</string>
-		<key>shortcut</key>
-		<string>suzhongqing</string>
+		<string>xinzhiyouyi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2296,6 +2632,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>不拘一格降人才</string>
+		<key>shortcut</key>
+		<string>bujuyigejiangrencai</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>不识庐山真面目</string>
 		<key>shortcut</key>
 		<string>bushilushanzhenmianmu</string>
@@ -2305,6 +2647,12 @@
 		<string>不思量</string>
 		<key>shortcut</key>
 		<string>busiliang</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>不要人夸好颜色</string>
+		<key>shortcut</key>
+		<string>buyaorenkuahaoyanse</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2428,6 +2776,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>粉骨碎身浑不怕</string>
+		<key>shortcut</key>
+		<string>fengusuishenhunbupa</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>峰峦如聚</string>
 		<key>shortcut</key>
 		<string>fengluanruju</string>
@@ -2437,6 +2791,12 @@
 		<string>赋体物而浏亮</string>
 		<key>shortcut</key>
 		<string>futiwuerliuliang</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>各领风骚数百年</string>
+		<key>shortcut</key>
+		<string>gelingfengsaoshubainian</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2506,6 +2866,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>化作春泥更护花</string>
+		<key>shortcut</key>
+		<string>huazuochunnigenghuhua</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>黄河入海流</string>
 		<key>shortcut</key>
 		<string>huangheruhailiu</string>
@@ -2527,6 +2893,12 @@
 		<string>寄蜉蝣于天地</string>
 		<key>shortcut</key>
 		<string>jifuyouyutiandi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>江山代有才人出</string>
+		<key>shortcut</key>
+		<string>jiangshandaiyoucairenchu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2617,6 +2989,12 @@
 		<string>路漫漫其修远兮</string>
 		<key>shortcut</key>
 		<string>lumanmanqixiuyuanxi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>落红不是无情物</string>
+		<key>shortcut</key>
+		<string>luohongbushiwuqingwu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -2950,6 +3328,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>问世间情是何物</string>
+		<key>shortcut</key>
+		<string>wenshijianqingshihewu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>我劝天公重抖擞</string>
+		<key>shortcut</key>
+		<string>woquantiangongzhongdousou</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>五步一楼</string>
 		<key>shortcut</key>
 		<string>wubuyilou</string>
@@ -3055,6 +3445,12 @@
 		<string>雁阵惊寒</string>
 		<key>shortcut</key>
 		<string>yanzhenjinghan</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>要留清白在人间</string>
+		<key>shortcut</key>
+		<string>yaoliuqingbaizairenjian</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -3166,6 +3562,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>直教生死相许</string>
+		<key>shortcut</key>
+		<string>zhijiaoshengsixiangxu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>只留清气满乾坤</string>
+		<key>shortcut</key>
+		<string>zhiliuqingqimanqiankun</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>只缘身在此山中</string>
 		<key>shortcut</key>
 		<string>zhiyuanshenzaicishanzhong</string>
@@ -3202,21 +3610,33 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>心之忧矣</string>
-		<key>shortcut</key>
-		<string>xinzhiyouyi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>那咤令</string>
 		<key>shortcut</key>
 		<string>nazhaling</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>摸鱼儿</string>
+		<string>巫山一段云</string>
 		<key>shortcut</key>
-		<string>moyuer</string>
+		<string>wushanyiduanyun</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>眼儿媚</string>
+		<key>shortcut</key>
+		<string>yanermei</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>人亦有言</string>
+		<key>shortcut</key>
+		<string>renyiyouyan</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>调笑令</string>
+		<key>shortcut</key>
+		<string>diaoxiaoling</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -3244,9 +3664,9 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>木兰花慢</string>
+		<string>夜行船</string>
 		<key>shortcut</key>
-		<string>mulanhuaman</string>
+		<string>yexingchuan</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -3256,21 +3676,39 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>牧羊关</string>
-		<key>shortcut</key>
-		<string>muyangguan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>调笑令</string>
-		<key>shortcut</key>
-		<string>diaoxiaoling</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>乐只君子</string>
 		<key>shortcut</key>
 		<string>lezhijunzi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>川拨棹</string>
+		<key>shortcut</key>
+		<string>chuanbozhao</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>杨柳枝</string>
+		<key>shortcut</key>
+		<string>yangliuzhi</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>忆秦娥</string>
+		<key>shortcut</key>
+		<string>yiqine</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>江南长洲人</string>
+		<key>shortcut</key>
+		<string>jiangnanzhangzhouren</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>牧羊关</string>
+		<key>shortcut</key>
+		<string>muyangguan</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -3280,9 +3718,9 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>眼儿媚</string>
+		<string>高阳台</string>
 		<key>shortcut</key>
-		<string>yanermei</string>
+		<string>gaoyangtai</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -4618,15 +5056,15 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>夜行船</string>
-		<key>shortcut</key>
-		<string>yexingchuan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>魂乎归来</string>
 		<key>shortcut</key>
 		<string>hunhuguilai</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>天仙子</string>
+		<key>shortcut</key>
+		<string>tianxianzi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -4636,27 +5074,45 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>清心镜</string>
+		<key>shortcut</key>
+		<string>qingxinjing</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>瑞鹧鸪</string>
+		<key>shortcut</key>
+		<string>ruizhegu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>嗟我怀人</string>
+		<key>shortcut</key>
+		<string>jiewohuairen</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>岂弟君子</string>
 		<key>shortcut</key>
 		<string>kaitijunzi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>我有嘉宾</string>
+		<key>shortcut</key>
+		<string>woyoujiabin</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>之子于归</string>
+		<key>shortcut</key>
+		<string>zhiziyugui</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>梧叶儿</string>
 		<key>shortcut</key>
 		<string>wuyeer</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>齐天乐</string>
-		<key>shortcut</key>
-		<string>qitianle</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>高阳台</string>
-		<key>shortcut</key>
-		<string>gaoyangtai</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -4687,12 +5143,6 @@
 		<string>秃厮儿</string>
 		<key>shortcut</key>
 		<string>tusier</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>川拨棹</string>
-		<key>shortcut</key>
-		<string>chuanbozhao</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -4756,6 +5206,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>江南吴县人</string>
+		<key>shortcut</key>
+		<string>jiangnanwuxianren</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>借问汉宫谁得似</string>
 		<key>shortcut</key>
 		<string>jiewenhangongshuideshi</string>
@@ -4783,6 +5239,18 @@
 		<string>若非群玉山头见</string>
 		<key>shortcut</key>
 		<string>ruofeiqunyushantoujian</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>数点雨声风约住</string>
+		<key>shortcut</key>
+		<string>shudianyushengfengyuezhu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>习习谷风</string>
+		<key>shortcut</key>
+		<string>xixigufeng</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -4837,6 +5305,12 @@
 		<string>遍插茱萸少一人</string>
 		<key>shortcut</key>
 		<string>bianchazhuyushaoyiren</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>冰肌玉骨</string>
+		<key>shortcut</key>
+		<string>bingjiyugu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -5086,6 +5560,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>花底离情三月雨</string>
+		<key>shortcut</key>
+		<string>huadiliqingsanyueyu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>花落知多少</string>
 		<key>shortcut</key>
 		<string>hualuozhiduoshao</string>
@@ -5188,6 +5668,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>君子万年</string>
+		<key>shortcut</key>
+		<string>junziwannian</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>君子有酒</string>
+		<key>shortcut</key>
+		<string>junziyoujiu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>客里相逢</string>
 		<key>shortcut</key>
 		<string>kelixiangfeng</string>
@@ -5239,6 +5731,12 @@
 		<string>落日故人情</string>
 		<key>shortcut</key>
 		<string>luorigurenqing</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>绿杨芳草长亭路</string>
+		<key>shortcut</key>
+		<string>lvyangfangcaochangtinglu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -5314,6 +5812,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>年少抛人容易去</string>
+		<key>shortcut</key>
+		<string>nianshaopaorenrongyiqu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>烹羊宰牛且为乐</string>
 		<key>shortcut</key>
 		<string>pengyangzainiuqieweile</string>
@@ -5371,6 +5875,18 @@
 		<string>求田问舍</string>
 		<key>shortcut</key>
 		<string>qiutianwenshe</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>去年天气旧亭台</string>
+		<key>shortcut</key>
+		<string>quniantianqijiutingtai</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>去似朝云无觅处</string>
+		<key>shortcut</key>
+		<string>qushizhaoyunwumichu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -5470,15 +5986,15 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>受降城外月如霜</string>
+		<string>时见疏星渡河汉</string>
 		<key>shortcut</key>
-		<string>shouxiangchengwaiyuerushuang</string>
+		<string>shijianshuxingduhehan</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>数点雨声风约住</string>
+		<string>受降城外月如霜</string>
 		<key>shortcut</key>
-		<string>shudianyushengfengyuezhu</string>
+		<string>shouxiangchengwaiyuerushuang</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -5500,6 +6016,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>水殿风来暗香满</string>
+		<key>shortcut</key>
+		<string>shuidianfenglaianxiangman</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>谁人更扫黄金台</string>
 		<key>shortcut</key>
 		<string>shuirengengsaohuangjintai</string>
@@ -5518,6 +6040,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>似曾相识燕归来</string>
+		<key>shortcut</key>
+		<string>sicengxiangshiyanguilai</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>思归多苦颜</string>
 		<key>shortcut</key>
 		<string>siguiduokuyan</string>
@@ -5527,6 +6055,12 @@
 		<string>叹息未应闲</string>
 		<key>shortcut</key>
 		<string>tanxiweiyingxian</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>天涯地角有穷时</string>
+		<key>shortcut</key>
+		<string>tianyadijiaoyouqiongshi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -5578,6 +6112,18 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>无可奈何花落去</string>
+		<key>shortcut</key>
+		<string>wukenaihehualuoqu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>无情不似多情苦</string>
+		<key>shortcut</key>
+		<string>wuqingbushiduoqingku</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>梧桐相待老</string>
 		<key>shortcut</key>
 		<string>wutongxiangdailao</string>
@@ -5596,6 +6142,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>夕阳西下几时回</string>
+		<key>shortcut</key>
+		<string>xiyangxixiajishihui</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>晓来思绕天涯</string>
 		<key>shortcut</key>
 		<string>xiaolaisiraotianya</string>
@@ -5608,9 +6160,21 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>小园香径独徘徊</string>
+		<key>shortcut</key>
+		<string>xiaoyuanxiangjingdupaihuai</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>斜阳只送平波远</string>
 		<key>shortcut</key>
 		<string>xieyangzhisongpingboyuan</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>斜月朦胧</string>
+		<key>shortcut</key>
+		<string>xieyuemenglong</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -5656,6 +6220,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>一寸还成千万缕</string>
+		<key>shortcut</key>
+		<string>yicunhaichengqianwanlv</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>一夫当关</string>
 		<key>shortcut</key>
 		<string>yifudangguan</string>
@@ -5665,6 +6235,12 @@
 		<string>意恐迟迟归</string>
 		<key>shortcut</key>
 		<string>yikongchichigui</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>一曲新词酒一杯</string>
+		<key>shortcut</key>
+		<string>yiquxincijiuyibei</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -5782,15 +6358,15 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>只在此山中</string>
+		<string>只有相思无尽处</string>
 		<key>shortcut</key>
-		<string>zhizaicishanzhong</string>
+		<string>zhiyouxiangsiwujinchu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>之子于归</string>
+		<string>只在此山中</string>
 		<key>shortcut</key>
-		<string>zhiziyugui</string>
+		<string>zhizaicishanzhong</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -5803,6 +6379,12 @@
 		<string>主人何为言少钱</string>
 		<key>shortcut</key>
 		<string>zhurenheweiyanshaoqian</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>自清凉无汗</string>
+		<key>shortcut</key>
+		<string>ziqingliangwuhan</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -6151,12 +6733,6 @@
 		<string>豳诗漫与</string>
 		<key>shortcut</key>
 		<string>binshimanyu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>冰肌玉骨</string>
-		<key>shortcut</key>
-		<string>bingjiyugu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -6916,6 +7492,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>春愁无力</string>
+		<key>shortcut</key>
+		<string>chunchouwuli</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>春初早被相思染</string>
 		<key>shortcut</key>
 		<string>chunchuzaobeixiangsiran</string>
@@ -7672,6 +8254,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>杜宇声声不忍闻</string>
+		<key>shortcut</key>
+		<string>duyushengshengburenwen</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>独在异乡为异客</string>
 		<key>shortcut</key>
 		<string>duzaiyixiangweiyike</string>
@@ -7891,6 +8479,12 @@
 		<string>翻笑无书</string>
 		<key>shortcut</key>
 		<string>fanxiaowushu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>芳草碧色</string>
+		<key>shortcut</key>
+		<string>fangcaobise</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -8596,6 +9190,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>海角逢春</string>
+		<key>shortcut</key>
+		<string>haijiaofengchun</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>还教一片随波去</string>
 		<key>shortcut</key>
 		<string>haijiaoyipiansuiboqu</string>
@@ -8953,12 +9553,6 @@
 		<string>呼唤登临</string>
 		<key>shortcut</key>
 		<string>huhuandenglin</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>花底离情三月雨</string>
-		<key>shortcut</key>
-		<string>huadiliqingsanyueyu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -10024,12 +10618,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>君子有酒</string>
-		<key>shortcut</key>
-		<string>junziyoujiu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>开国何茫然</string>
 		<key>shortcut</key>
 		<string>kaiguohemangran</string>
@@ -10774,6 +11362,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>柳外楼高空断魂</string>
+		<key>shortcut</key>
+		<string>liuwailougaokongduanhun</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>留我花间住</string>
 		<key>shortcut</key>
 		<string>liuwohuajianzhu</string>
@@ -11011,12 +11605,6 @@
 		<string>绿深门户</string>
 		<key>shortcut</key>
 		<string>lvshenmenhu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>绿杨芳草长亭路</string>
-		<key>shortcut</key>
-		<string>lvyangfangcaochangtinglu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -11644,12 +12232,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>年少抛人容易去</string>
-		<key>shortcut</key>
-		<string>nianshaopaorenrongyiqu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>年事梦中休</string>
 		<key>shortcut</key>
 		<string>nianshimengzhongxiu</string>
@@ -11911,6 +12493,18 @@
 		<string>绮陌红楼</string>
 		<key>shortcut</key>
 		<string>qimohonglou</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>萋萋遍南陌</string>
+		<key>shortcut</key>
+		<string>qiqibiannanmo</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>萋萋芳草忆王孙</string>
+		<key>shortcut</key>
+		<string>qiqifangcaoyiwangsun</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -12550,21 +13144,9 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>去年天气旧亭台</string>
-		<key>shortcut</key>
-		<string>quniantianqijiutingtai</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>曲曲屏山</string>
 		<key>shortcut</key>
 		<string>ququpingshan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>去似朝云无觅处</string>
-		<key>shortcut</key>
-		<string>qushizhaoyunwumichu</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -13210,12 +13792,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>时见疏星渡河汉</string>
-		<key>shortcut</key>
-		<string>shijianshuxingduhehan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>时见松枥皆十围</string>
 		<key>shortcut</key>
 		<string>shijiansonglijieshiwei</string>
@@ -13345,6 +13921,12 @@
 		<string>十载西湖</string>
 		<key>shortcut</key>
 		<string>shizaixihu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>试重寻消息</string>
+		<key>shortcut</key>
+		<string>shizhongxunxiaoxi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -13492,12 +14074,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>水殿风来暗香满</string>
-		<key>shortcut</key>
-		<string>shuidianfenglaianxiangman</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>水调数声持酒听</string>
 		<key>shortcut</key>
 		<string>shuidiaoshushengchijiuting</string>
@@ -13579,12 +14155,6 @@
 		<string>说与萧娘未知道</string>
 		<key>shortcut</key>
 		<string>shuoyuxiaoniangweizhidao</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>似曾相识燕归来</string>
-		<key>shortcut</key>
-		<string>sicengxiangshiyanguilai</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -13903,12 +14473,6 @@
 		<string>天涯地角寻思遍</string>
 		<key>shortcut</key>
 		<string>tianyadijiaoxinsibian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>天涯地角有穷时</string>
-		<key>shortcut</key>
-		<string>tianyadijiaoyouqiongshi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -14242,6 +14806,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>忘则怎生便忘得</string>
+		<key>shortcut</key>
+		<string>wangzezenshengbianwangde</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>望中酒旆闪闪</string>
 		<key>shortcut</key>
 		<string>wangzhongjiupeishanshan</string>
@@ -14263,6 +14833,12 @@
 		<string>危乎高哉</string>
 		<key>shortcut</key>
 		<string>weihugaozai</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>未见君子</string>
+		<key>shortcut</key>
+		<string>weijianjunzi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -14500,12 +15076,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>无可奈何花落去</string>
-		<key>shortcut</key>
-		<string>wukenaihehualuoqu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>五马莫留连</string>
 		<key>shortcut</key>
 		<string>wumamoliulian</string>
@@ -14527,12 +15097,6 @@
 		<string>无奈被些名利缚</string>
 		<key>shortcut</key>
 		<string>wunaibeixieminglifu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>无情不似多情苦</string>
-		<key>shortcut</key>
-		<string>wuqingbushiduoqingku</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -14779,12 +15343,6 @@
 		<string>夕阳无限好</string>
 		<key>shortcut</key>
 		<string>xiyangwuxianhao</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>夕阳西下几时回</string>
-		<key>shortcut</key>
-		<string>xiyangxixiajishihui</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -15178,12 +15736,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>小园香径独徘徊</string>
-		<key>shortcut</key>
-		<string>xiaoyuanxiangjingdupaihuai</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>小舟从此逝</string>
 		<key>shortcut</key>
 		<string>xiaozhoucongcishi</string>
@@ -15271,12 +15823,6 @@
 		<string>斜月半窗还少睡</string>
 		<key>shortcut</key>
 		<string>xieyuebanchuanghaishaoshui</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>斜月朦胧</string>
-		<key>shortcut</key>
-		<string>xieyuemenglong</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -15934,12 +16480,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>一寸还成千万缕</string>
-		<key>shortcut</key>
-		<string>yicunhaichengqianwanlv</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>一寸柔情</string>
 		<key>shortcut</key>
 		<string>yicunrouqing</string>
@@ -15949,6 +16489,12 @@
 		<string>衣带渐宽都不悔</string>
 		<key>shortcut</key>
 		<string>yidaijiankuandoubuhui</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>忆得盈盈拾翠侣</string>
+		<key>shortcut</key>
+		<string>yideyingyingshicuilv</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -16081,12 +16627,6 @@
 		<string>一丘一壑也风流</string>
 		<key>shortcut</key>
 		<string>yiqiuyiheyefengliu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>一曲新词酒一杯</string>
-		<key>shortcut</key>
-		<string>yiquxincijiuyibei</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -16426,6 +16966,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>莺啼燕语</string>
+		<key>shortcut</key>
+		<string>yingtiyanyu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>莺啼燕语报新年</string>
 		<key>shortcut</key>
 		<string>yingtiyanyubaoxinnian</string>
@@ -16534,6 +17080,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>又还问鳞鸿</string>
+		<key>shortcut</key>
+		<string>youhaiwenlinhong</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>有恨无人省</string>
 		<key>shortcut</key>
 		<string>youhenwurensheng</string>
@@ -16597,6 +17149,12 @@
 		<string>有流莺劝我</string>
 		<key>shortcut</key>
 		<string>youliuyingquanwo</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>有美一人</string>
+		<key>shortcut</key>
+		<string>youmeiyiren</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -16729,6 +17287,12 @@
 		<string>雨打风吹去</string>
 		<key>shortcut</key>
 		<string>yudafengchuiqu</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>雨打梨花深闭门</string>
+		<key>shortcut</key>
+		<string>yudalihuashenbimen</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -17464,12 +18028,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>只有相思无尽处</string>
-		<key>shortcut</key>
-		<string>zhiyouxiangsiwujinchu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>只与蛮笺象管</string>
 		<key>shortcut</key>
 		<string>zhiyumanjianxiangguan</string>
@@ -17698,12 +18256,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>自清凉无汗</string>
-		<key>shortcut</key>
-		<string>ziqingliangwuhan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>自谓经过旧不迷</string>
 		<key>shortcut</key>
 		<string>ziweijingguojiubumi</string>
@@ -17860,15 +18412,27 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>太平令</string>
+		<key>shortcut</key>
+		<string>taipingling</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>乌夜啼</string>
+		<key>shortcut</key>
+		<string>wuyeti</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>天净沙</string>
 		<key>shortcut</key>
 		<string>tianjingsha</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>太平令</string>
+		<string>捣练子</string>
 		<key>shortcut</key>
-		<string>taipingling</string>
+		<string>daolianzi</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -20500,12 +21064,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>春愁无力</string>
-		<key>shortcut</key>
-		<string>chunchouwuli</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>春窗曙灭九微火</string>
 		<key>shortcut</key>
 		<string>chunchuangshumiejiuweihuo</string>
@@ -22348,12 +22906,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>杜宇声声不忍闻</string>
-		<key>shortcut</key>
-		<string>duyushengshengburenwen</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>渡远荆门外</string>
 		<key>shortcut</key>
 		<string>duyuanjingmenwai</string>
@@ -22801,12 +23353,6 @@
 		<string>放冰蜍飞到</string>
 		<key>shortcut</key>
 		<string>fangbingchufeidao</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>芳草碧色</string>
-		<key>shortcut</key>
-		<string>fangcaobise</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -24949,12 +25495,6 @@
 		<string>还将梦去</string>
 		<key>shortcut</key>
 		<string>haijiangmengqu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>海角逢春</string>
-		<key>shortcut</key>
-		<string>haijiaofengchun</string>
 	</dict>
 	<dict>
 		<key>phrase</key>
@@ -28234,6 +28774,12 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
+		<string>今我不乐</string>
+		<key>shortcut</key>
+		<string>jinwobule</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>今我不乐思岳阳</string>
 		<key>shortcut</key>
 		<string>jinwobulesiyueyang</string>
@@ -29008,12 +29554,6 @@
 	</dict>
 	<dict>
 		<key>phrase</key>
-		<string>君子万年</string>
-		<key>shortcut</key>
-		<string>junziwannian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
 		<string>君子意如何</string>
 		<key>shortcut</key>
 		<string>junziyiruhe</string>
@@ -29461,546 +30001,6 @@
 		<string>苦心岂免容蝼蚁</string>
 		<key>shortcut</key>
 		<string>kuxinqimianronglouyi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>跨鹤程高</string>
-		<key>shortcut</key>
-		<string>kuahechenggao</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>跨马出郊时极目</string>
-		<key>shortcut</key>
-		<string>kuamachujiaoshijimu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>快劒斫断生蛟鼍</string>
-		<key>shortcut</key>
-		<string>kuaijianzhuoduanshengjiaotuo</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>脍鲈江汉未归客</string>
-		<key>shortcut</key>
-		<string>kuailujianghanweiguike</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>宽带因春</string>
-		<key>shortcut</key>
-		<string>kuandaiyinchun</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>狂夫富贵在青春</string>
-		<key>shortcut</key>
-		<string>kuangfufuguizaiqingchun</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>况复秦兵耐苦战</string>
-		<key>shortcut</key>
-		<string>kuangfuqinbingnaikuzhan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>狂歌似旧</string>
-		<key>shortcut</key>
-		<string>kuanggeshijiu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>狂歌五柳前</string>
-		<key>shortcut</key>
-		<string>kuanggewuliuqian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>况乃未休兵</string>
-		<key>shortcut</key>
-		<string>kuangnaiweixiubing</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>况是蔡家亲</string>
-		<key>shortcut</key>
-		<string>kuangshicaijiaqin</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>况桃花颜色</string>
-		<key>shortcut</key>
-		<string>kuangtaohuayanse</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>况有弟子传芬芳</string>
-		<key>shortcut</key>
-		<string>kuangyoudizichuanfenfang</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>愧君相见频</string>
-		<key>shortcut</key>
-		<string>kuijunxiangjianpin</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>媿君犹遣慎风波</string>
-		<key>shortcut</key>
-		<string>kuijunyouqianshenfengbo</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>窥室唯案几</string>
-		<key>shortcut</key>
-		<string>kuishiweianji</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>困眠初熟</string>
-		<key>shortcut</key>
-		<string>kunmianchushu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>蜡炬成灰泪始乾</string>
-		<key>shortcut</key>
-		<string>lajuchenghuileishiqian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>蜡照半笼金翡翠</string>
-		<key>shortcut</key>
-		<string>lazhaobanlongjinfeicui</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>蜡烛有心还惜别</string>
-		<key>shortcut</key>
-		<string>lazhuyouxinhaixibie</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来从楚国游</string>
-		<key>shortcut</key>
-		<string>laicongchuguoyou</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来从海底</string>
-		<key>shortcut</key>
-		<string>laiconghaidi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来对白头吟</string>
-		<key>shortcut</key>
-		<string>laiduibaitouyin</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来寄修椽</string>
-		<key>shortcut</key>
-		<string>laijixiuchuan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>赖明月曾知旧游处</string>
-		<key>shortcut</key>
-		<string>laimingyuecengzhijiuyouchu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来去九江侧</string>
-		<key>shortcut</key>
-		<string>laiqujiujiangce</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来日绮窗前</string>
-		<key>shortcut</key>
-		<string>lairiqichuangqian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来日岁华新</string>
-		<key>shortcut</key>
-		<string>lairisuihuaxin</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来如雷霆收震怒</string>
-		<key>shortcut</key>
-		<string>lairuleitingshouzhennu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来时旧路</string>
-		<key>shortcut</key>
-		<string>laishijiulu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来是空言去绝踪</string>
-		<key>shortcut</key>
-		<string>laishikongyanqujuezong</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来时陌上初熏</string>
-		<key>shortcut</key>
-		<string>laishimoshangchuxun</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来时衣上云</string>
-		<key>shortcut</key>
-		<string>laishiyishangyun</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来途若梦行</string>
-		<key>shortcut</key>
-		<string>laituruomengxing</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>来寻陌上花钿</string>
-		<key>shortcut</key>
-		<string>laixunmoshanghuadian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>赖有高楼百尺</string>
-		<key>shortcut</key>
-		<string>laiyougaoloubaichi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>赖有歌眉舒绿</string>
-		<key>shortcut</key>
-		<string>laiyougemeishulv</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>赖兹托令门</string>
-		<key>shortcut</key>
-		<string>laizituolingmen</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>兰成憔悴</string>
-		<key>shortcut</key>
-		<string>lanchengqiaocui</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>栏干凭暖</string>
-		<key>shortcut</key>
-		<string>langanpingnuan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>阑干影卧东厢月</string>
-		<key>shortcut</key>
-		<string>langanyingwodongxiangyue</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>览景想前欢</string>
-		<key>shortcut</key>
-		<string>lanjingxiangqianhuan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>蓝田日暖玉生烟</string>
-		<key>shortcut</key>
-		<string>lantianrinuanyushengyan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>兰叶春葳蕤</string>
-		<key>shortcut</key>
-		<string>lanyechunweirui</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>揽衣推枕起裴回</string>
-		<key>shortcut</key>
-		<string>lanyituizhenqipeihui</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>兰苑未空</string>
-		<key>shortcut</key>
-		<string>lanyuanweikong</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>兰芷满芳洲</string>
-		<key>shortcut</key>
-		<string>lanzhimanfangzhou</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>兰舟容与</string>
-		<key>shortcut</key>
-		<string>lanzhourongyu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>郎骑竹马来</string>
-		<key>shortcut</key>
-		<string>langqizhumalai</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老大逢场慵作戏</string>
-		<key>shortcut</key>
-		<string>laodafengchangyongzuoxi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老大嫁作商人妇</string>
-		<key>shortcut</key>
-		<string>laodajiazuoshangrenfu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老夫不知其所往</string>
-		<key>shortcut</key>
-		<string>laofubuzhiqisuowang</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老来可惯通宵饮</string>
-		<key>shortcut</key>
-		<string>laolaikeguantongxiaoyin</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老了杜郎</string>
-		<key>shortcut</key>
-		<string>laoledulang</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老了玉关豪杰</string>
-		<key>shortcut</key>
-		<string>laoleyuguanhaojie</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老泪洒西州</string>
-		<key>shortcut</key>
-		<string>laoleisaxizhou</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老木寒云满故城</string>
-		<key>shortcut</key>
-		<string>laomuhanyunmangucheng</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>老眼平生空四海</string>
-		<key>shortcut</key>
-		<string>laoyanpingshengkongsihai</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>乐极哀来月东出</string>
-		<key>shortcut</key>
-		<string>lejiailaiyuedongchu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>乐幽心屡止</string>
-		<key>shortcut</key>
-		<string>leyouxinlvzhi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>乐游原上望昭陵</string>
-		<key>shortcut</key>
-		<string>leyouyuanshangwangzhaoling</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>雷鼓动山川</string>
-		<key>shortcut</key>
-		<string>leigudongshanchuan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪痕带霜微凝</string>
-		<key>shortcut</key>
-		<string>leihendaishuangweining</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪花落枕红棉泠</string>
-		<key>shortcut</key>
-		<string>leihualaozhenhongmianling</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪满参差雁</string>
-		<key>shortcut</key>
-		<string>leimancenciyan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪盘如露</string>
-		<key>shortcut</key>
-		<string>leipanrulu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪湿阑干花著露</string>
-		<key>shortcut</key>
-		<string>leishilanganhuazhulu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪湿罗巾梦不成</string>
-		<key>shortcut</key>
-		<string>leishiluojinmengbucheng</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪眼愁肠先已断</string>
-		<key>shortcut</key>
-		<string>leiyanchouchangxianyiduan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪珠弹粉</string>
-		<key>shortcut</key>
-		<string>leizhudanfen</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪珠阁定空相觑</string>
-		<key>shortcut</key>
-		<string>leizhugedingkongxiangqu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>泪竹痕鲜</string>
-		<key>shortcut</key>
-		<string>leizhuhenxian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>冷淡燕脂匀注</string>
-		<key>shortcut</key>
-		<string>lengdanyanzhiyunzhu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>冷浸佳人淡脂粉</string>
-		<key>shortcut</key>
-		<string>lengjinjiarendanzhifen</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>冷落新诗</string>
-		<key>shortcut</key>
-		<string>lengluoxinshi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>冷芯数枝争发</string>
-		<key>shortcut</key>
-		<string>lengxinshuzhizhengfa</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>冷眼尽归图画上</string>
-		<key>shortcut</key>
-		<string>lengyanjinguituhuashang</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>离杯惜共传</string>
-		<key>shortcut</key>
-		<string>libeixigongchuan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>离别正堪悲</string>
-		<key>shortcut</key>
-		<string>libiezhengkanbei</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>离别自堪悲</string>
-		<key>shortcut</key>
-		<string>libiezikanbei</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>立残更箭</string>
-		<key>shortcut</key>
-		<string>licangengjian</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>离肠未语先断</string>
-		<key>shortcut</key>
-		<string>lichangweiyuxianduan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>离愁正引千丝乱</string>
-		<key>shortcut</key>
-		<string>lichouzhengyinqiansiluan</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>骊宫高处入青云</string>
-		<key>shortcut</key>
-		<string>ligonggaochuruqingyun</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>骊宫夜采铅水</string>
-		<key>shortcut</key>
-		<string>ligongyecaiqianshui</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>李广无功缘数奇</string>
-		<key>shortcut</key>
-		<string>liguangwugongyuanshuqi</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>梨花满地不开门</string>
-		<key>shortcut</key>
-		<string>lihuamandibukaimen</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>梨花飘雪</string>
-		<key>shortcut</key>
-		<string>lihuapiaoxue</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>棃花一枝春带雨</string>
-		<key>shortcut</key>
-		<string>lihuayizhichundaiyu</string>
-	</dict>
-	<dict>
-		<key>phrase</key>
-		<string>梨花榆火催寒食</string>
-		<key>shortcut</key>
-		<string>lihuayuhuocuihanshi</string>
 	</dict>
 </array>
 </plist>

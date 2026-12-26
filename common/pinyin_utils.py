@@ -125,6 +125,12 @@ class SmartPinyinConverter:
             key=lambda kv: len(kv[0]),
             reverse=True,
         )
+        self._override_map = {k: v for k, v in self.phrase_overrides if len(k) == len(v)}
+        self._override_re = (
+            re.compile("|".join(re.escape(k) for k, v in self.phrase_overrides if len(k) == len(v)))
+            if self._override_map
+            else None
+        )
         self.char_overrides_when_trad = char_overrides_when_trad or {}
         self._het_cache: dict[str, set[str]] = {}
         self._py_cache: dict[tuple[str, str], str | None] = {}
@@ -208,27 +214,37 @@ class SmartPinyinConverter:
 
         # Apply phrase overrides (longest match first; track overridden indices so shorter rules don't clobber)
         locked = [False] * n
-        all_overrides = list(self.phrase_overrides)
-        if extra_phrase_overrides:
-            all_overrides = sorted(extra_phrase_overrides, key=lambda kv: len(kv[0]), reverse=True) + all_overrides
-
-        for phrase, py_list in all_overrides:
-            plen = len(phrase)
-            if plen > n or plen != len(py_list):
-                continue
+        if not extra_phrase_overrides and self._override_re is not None:
             for src in (trad, simp):
                 if len(src) != n:
                     continue
-                start = 0
-                while True:
-                    idx = src.find(phrase, start)
-                    if idx == -1:
-                        break
-                    if not any(locked[idx:idx + plen]):
-                        syls[idx:idx + plen] = py_list
-                        for k in range(idx, idx + plen):
+                for m in self._override_re.finditer(src):
+                    idx, end = m.start(), m.end()
+                    if not any(locked[idx:end]):
+                        syls[idx:end] = self._override_map[m.group(0)]
+                        for k in range(idx, end):
                             locked[k] = True
-                    start = idx + 1
+        else:
+            all_overrides = list(self.phrase_overrides)
+            if extra_phrase_overrides:
+                all_overrides = sorted(extra_phrase_overrides, key=lambda kv: len(kv[0]), reverse=True) + all_overrides
+            for phrase, py_list in all_overrides:
+                plen = len(phrase)
+                if plen > n or plen != len(py_list):
+                    continue
+                for src in (trad, simp):
+                    if len(src) != n:
+                        continue
+                    start = 0
+                    while True:
+                        idx = src.find(phrase, start)
+                        if idx == -1:
+                            break
+                        if not any(locked[idx:idx + plen]):
+                            syls[idx:idx + plen] = py_list
+                            for k in range(idx, idx + plen):
+                                locked[k] = True
+                        start = idx + 1
 
         if extra_post_fn is not None:
             extra_post_fn(trad, simp, syls, locked)
