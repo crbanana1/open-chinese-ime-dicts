@@ -1,10 +1,16 @@
-# 03 · 中华古诗词词库（词牌 · 曲牌 · 名篇 · 经典名句）
+# 03 · 中华古代诗词曲赋词库（诗 · 词 · 曲 · 赋 · 词牌曲牌全覆盖）
 
 [![License: MITNC-1.1](https://img.shields.io/badge/Code%20License-MITNC--1.1-red.svg)](../../LICENSE)
-[![Data Source](https://img.shields.io/badge/Data-MIT-green.svg)](#数据来源与许可)
-[![Entries](https://img.shields.io/badge/词条数-40%2C027%20(简)-brightgreen)](#一键直接下载)
+[![Data Source](https://img.shields.io/badge/Data-MIT%20%2B%20Public%20Domain-green.svg)](#数据来源与许可)
+[![Entries](https://img.shields.io/badge/词条数-192%2C947%20(简)-brightgreen)](#一键直接下载)
 
-基于开源项目 **[chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)**（MIT 协议）精选构建，涵盖 **1,824 个词牌名与曲牌名**、**8,372 篇经典诗文篇名**及 **30,062 条高频古典名句**（精选自《唐诗三百首》《宋词三百首》《水墨唐诗》《诗经》《楚辞》《花间集》《南唐二主词》《曹操诗集》《纳兰性德诗集》《蒙学》《论语》等），兼顾丰富度与打字流畅度。
+全面覆盖中国古典文学 **诗、词、曲、赋** 四大文体，共收录 **192,947 条（简）/ 192,939 条（繁）** 精选词条，并提供**按文体独立拆分的 Fcitx5 / Rime 分包**，兼顾全量覆盖与日常输入流畅度：
+
+- **诗（90,451 条）**：《诗经》《古诗源》《乐府诗集》《曹操诗集》《唐诗三百首》《水墨唐诗》《千家诗》《全唐诗》《全宋诗》高热度名篇与名句、《蒙学》《论语》；
+- **词（38,772 条）**：《宋词三百首》《花间集》《南唐二主词》《纳兰性德词》及《全宋词》名家高热度名词名句；
+- **曲（35,669 条）**：《全元散曲》《元曲选》（百种元杂剧剧目）、`chinese-poetry` 元曲及《窦娥冤》《牡丹亭》《桃花扇》《西厢记》《长生殿》等戏曲经典名目与唱词名句；
+- **赋（26,737 条）**：《楚辞》《御定历代赋汇》（2,500+ 历代赋篇名）、《六朝文絜》（汉魏六朝骈赋）、《古文观止》（222 篇含文赋骈文）、《二京赋》《文赋》《哀江南赋》《洛神赋》等传世辞赋篇名与四六骈句；
+- **词牌 / 曲牌 / 宫调 / 乐府古题（2,988 条）+ 历代名家（154 位）**。
 
 ---
 
@@ -12,25 +18,29 @@
 
 | 适用输入法 | 文件（点击直接下载） | 简繁 | 词条数 | 体积 | 说明 |
 | --- | --- | :---: | ---: | ---: | --- |
-| **Fcitx5 / 安卓小企鹅** | [**`chinese_poetry_chs.dict`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/fcitx5/chinese_poetry_chs.dict) / [文本版 `.txt`](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/fcitx5/chinese_poetry_chs.txt) | 简体 | 40,027 | 910 KB | **推荐首选**：小企鹅/桌面 Fcitx5 直接导入 |
-| **Fcitx5 / 安卓小企鹅（繁）** | [**`chinese_poetry_cht.dict`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/fcitx5/chinese_poetry_cht.dict) / [文本版 `.txt`](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/fcitx5/chinese_poetry_cht.txt) | 繁体 | 40,027 | 911 KB | 繁体版二进制与纯文本词库 |
-| **Rime（雾凇 / 朙月 / 小狼毫 / 鼠须管 / 同文 / 仓）** | [**`chinese_poetry_chs.dict.yaml`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/rime/chinese_poetry_chs.dict.yaml) / [繁体版](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/rime/chinese_poetry_cht.dict.yaml) | 简/繁 | 40,027 | 1.6 MB | 挂载到 `import_tables` 后重新部署 |
-| **Windows 10/11 微软拼音** | [**`chinese_poetry_top20k_chs.dat`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/mspinyin/chinese_poetry_top20k_chs.dat) | 简体 | 20,000 | 1.4 MB | 原生二进制 `.dat`，系统设置直接导入 |
-| **Gboard（安卓谷歌键盘）** | [**`chinese_poetry_gboard_top30k_chs.zip`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/gboard/chinese_poetry_gboard_top30k_chs.zip) / [完整版](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/gboard/chinese_poetry_gboard_full_chs.zip) | 简体 | 30,000 | 509 KB | Gboard 个人字典直接导入（无需解压） |
-| **macOS / iOS 原生拼音** | [**`chinese_poetry_macos_top5k_chs.plist`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/others/chinese_poetry_macos_top5k_chs.plist) | 简体 | 5,000 | 647 KB | 拖入 macOS「文本替换」，支持 iCloud 同步 |
-| **搜狗 / QQ / 百度拼音** | [**`chinese_poetry_sogou_qq_baidu_chs.zip`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/others/chinese_poetry_sogou_qq_baidu_chs.zip) | 简体 | 40,027 | 1.9 MB | 含搜狗(GBK)、QQ(UTF-16)、百度(UTF-16) |
-| **通用 TSV（深蓝词库转换）** | [**`chinese_poetry_universal_tsv.zip`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/others/chinese_poetry_universal_tsv.zip) | 简+繁 | 40,027 | 1.3 MB | UTF-8 含分类列，可转微信/讯飞/手心/五笔等 |
+| **Fcitx5 / 安卓小企鹅** | [**`chinese_poetry_chs.dict`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/fcitx5/chinese_poetry_chs.dict) / [文本版 `.txt`](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/fcitx5/chinese_poetry_chs.txt) | 简体 | 192,947 | 4.4 MB | **推荐首选**：诗·词·曲·赋全量合集，直接导入 |
+| **Fcitx5 / 安卓小企鹅（繁）** | [**`chinese_poetry_cht.dict`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/fcitx5/chinese_poetry_cht.dict) / [文本版 `.txt`](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/fcitx5/chinese_poetry_cht.txt) | 繁体 | 192,939 | 4.4 MB | 繁体版二进制与纯文本词库 |
+| **Rime（雾凇 / 朙月 / 小狼毫 / 鼠须管 / 同文 / 仓）** | [**`chinese_poetry_chs.dict.yaml`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/rime/chinese_poetry_chs.dict.yaml) / [繁体版](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/rime/chinese_poetry_cht.dict.yaml) | 简/繁 | 192,947 | 7.9 MB | 挂载到 `import_tables` 后重新部署 |
+| **按文体独立分包（Fcitx5 + Rime）** | [**`chinese_poetry_by_genre_fcitx5_rime.zip`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/others/chinese_poetry_by_genre_fcitx5_rime.zip) | 简体 | 5 分包 | 7.8 MB | 独立拆分 `诗 / 词 / 曲 / 赋 / 词牌曲牌`，按需选用 |
+| **Windows 10/11 微软拼音** | [**`chinese_poetry_top20k_chs.dat`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/mspinyin/chinese_poetry_top20k_chs.dat) | 简体 | 20,000 | 1.4 MB | 原生二进制 `.dat`，按权重精选高频名篇名句 |
+| **Gboard（安卓谷歌键盘）** | [**`chinese_poetry_gboard_top30k_chs.zip`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/gboard/chinese_poetry_gboard_top30k_chs.zip) / [完整版](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/gboard/chinese_poetry_gboard_full_chs.zip) | 简体 | 30,000 | 497 KB | Gboard 个人字典直接导入（无需解压） |
+| **macOS / iOS 原生拼音** | [**`chinese_poetry_macos_top5k_chs.plist`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/others/chinese_poetry_macos_top5k_chs.plist) | 简体 | 5,000 | 641 KB | 拖入 macOS「文本替换」，支持 iCloud 同步 |
+| **搜狗 / QQ / 百度拼音** | [**`chinese_poetry_sogou_qq_baidu_chs.zip`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/others/chinese_poetry_sogou_qq_baidu_chs.zip) | 简体 | 192,947 | 9.9 MB | 含搜狗(GBK)、QQ(UTF-16)、百度(UTF-16) |
+| **通用 TSV（深蓝词库转换）** | [**`chinese_poetry_universal_tsv.zip`**](https://github.com/crbanana1/open-chinese-ime-dicts/raw/main/dicts/03-chinese-poetry/others/chinese_poetry_universal_tsv.zip) | 简+繁 | 192,947 | 6.9 MB | UTF-8 含文体分类列，可转微信/讯飞/手心/五笔等 |
 
 ---
 
 ## 清洗与校音亮点
 
-- **词牌/曲牌与名篇专项校音**：`水调歌头 (shui'diao'ge'tou)`、`清平乐 (qing'ping'yue)`、`将进酒 (qiang'jin'jiu / jiang'jin'jiu)`、`踏莎行 (ta'suo'xing / ta'sha'xing)`、`生查子 (sheng'zha'zi / sheng'cha'zi)`、`琵琶行 (pi'pa'xing)`、`长恨歌 (chang'hen'ge)`、`天姥 (tian'mu)`、`单于 (chan'yu)`、`参差 (cen'ci)`、`窈窕 (yao'tiao)`；
-- **双读音友好**：对 `将进酒`、`踏莎行`、`生查子`、`扁舟` 等常见两读词条同时支持传统读音与现代习惯拼写。
+- **赋类专项校音**：系统修正全部 20 个 `*都赋`（`三都赋 / 两都赋 / 东都赋 / 西都赋 / 蜀都赋 / 汴都赋` 等均正读 `du` 而非 `dou`），并校对 `阿房宫赋 (e'pang'gong'fu / a'fang'gong'fu)`、`鵩鸟赋 (fu'niao'fu)`、`冯虚御风 (ping'xu'yu'feng / feng'xu'yu'feng)`、`浩浩汤汤 (hao'hao'shang'shang)`、`伛偻提携 (yu'lv'ti'xie)`、`觥筹交错 (gong'chou'jiao'cuo)`、`悄怆幽邃 (qiao'chuang'you'sui)`；
+- **曲类专项校音**：完整收录宫调与曲牌并校对 `双调 / 越调 / 大石调 / 般涉调 (diao)`、`仙吕 / 中吕 / 南吕 (lv)`、`天净沙`、`山坡羊`、`沉醉东风`、`单刀会 (dan'dao'hui)`、`窦娥冤 (dou'e'yuan)`、`睢景臣 (sui'jing'chen)` 等；
+- **诗词乐府专项校音**：`水调歌头 (shui'diao'ge'tou)`、`清平乐 (qing'ping'yue)`、`绛都春 (jiang'du'chun)`、`将进酒 (qiang'jin'jiu / jiang'jin'jiu)`、`踏莎行 (ta'suo'xing / ta'sha'xing)`、`生查子 (sheng'zha'zi / sheng'cha'zi)`、`琵琶行 / 长歌行 / 客中行 / 贫交行 (xing)`、`一骑红尘妃子笑 (yi'ji / yi'qi)`、`乡音无改鬓毛衰 (shuai / cui)`、`远上寒山石径斜 (xie / xia)`；
+- **双读音友好**：对 `阿房宫赋`、`冯虚御风`、`将进酒`、`踏莎行`、`生查子`、`扁舟` 等常见两读词条同时支持传统读音与现代习惯拼写，78 项跨文体抽检 100% 通过。
 
 ---
 
 ## 数据来源与许可
 
-- **原始数据**：[chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)（MIT License）。
+- **开源数据集**：[chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)（MIT License）。
+- **公版古籍典藏**：《御定历代赋汇》《古文观止》《六朝文絜》《全元散曲》《元曲选》《乐府诗集》《古诗源》《千家诗》《二京赋》《文赋》《哀江南赋》《窦娥冤》《牡丹亭》《桃花扇》（均为古代公有领域传世典籍文本）。
 - **构建代码与文档**：[`builders/build_03_chinese_poetry.py`](../../builders/build_03_chinese_poetry.py) 及公共引擎遵循 **[MITNC-1.1](../../LICENSE)**。
